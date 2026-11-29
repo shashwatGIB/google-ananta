@@ -132,6 +132,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 @media(max-width:600px){.lb{padding:60px 8px 16px}.lb .nv{top:auto;bottom:16px}.hide-s{display:none}td,th{padding-inline:10px}}
 @media(max-width:600px){.tlrow,.axis{grid-template-columns:44px minmax(0,1fr)}.tlrow .ml{display:none}.ax span:nth-child(even){display:none}}
 @media(prefers-reduced-motion:reduce){.panel{transition:none}}
+
+.days{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.days .nv2{width:36px;height:36px;border-radius:50%;border:1px solid var(--ln);background:var(--sf);color:var(--ink);cursor:pointer;font-size:16px}
+.days .nv2:disabled{opacity:.35;cursor:default}
+.dchips{display:flex;gap:6px;overflow-x:auto;max-width:100%}
+.dchips button{flex:none;font:inherit;font-size:13px;font-weight:500;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);cursor:pointer;white-space:nowrap}
+.dchips button[aria-pressed=true]{background:var(--ink);color:var(--sf);border-color:var(--ink)}
+.dchips button.quiet{color:var(--mu)}
+.dt2{display:flex;flex-direction:column;align-items:flex-end;gap:8px}.dt2 .sub2{font-size:13px;color:var(--mu)}
+@media(max-width:700px){.dt2{align-items:flex-start}.days{justify-content:flex-start}}
+.period{display:flex;gap:24px;flex-wrap:wrap;align-items:baseline;padding:12px 20px;margin-top:16px;font-size:14px;color:var(--mu)}
+.period b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+.banner.warn{border-left-color:var(--warn)}.banner.warn .ic{background:var(--warnbg);color:var(--warn)}
+.banner.info{border-left-color:var(--info)}.banner.info .ic{background:var(--infobg);color:var(--info)}
+.notes{list-style:none;margin:0;padding:16px 20px;display:grid;gap:8px;font-size:14px}.notes li{padding-left:18px;position:relative}.notes li:before{content:"";position:absolute;left:2px;top:8px;width:6px;height:6px;border-radius:50%;background:var(--info)}
+.empty{padding:24px 20px;color:var(--mu);font-size:14px}
+.inc+.inc{margin-top:16px}
 </style>
 </head>
 <body>
@@ -142,7 +159,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
    <span class="sep"></span>
    <div><h1>Daily warewashing operations</h1><p>Google Ananta, Bengaluru · Service provider: InfinityBox · Food-service partner: Compass</p></div>
   </div>
-  <div class="dt"><b>Thursday, 26 November 2026</b><span>Day closed 11:28 pm · Wash and QC at Google Opal</span></div>
+  <div class="dt2">
+   <div class="days"><button class="nv2" id="dprev" aria-label="Previous day">‹</button><div class="dchips" id="dchips" role="group" aria-label="Choose a day"></div><button class="nv2" id="dnext" aria-label="Next day">›</button></div>
+   <span class="sub2" id="dsub"></span>
+  </div>
  </div>
 </header>
 <nav class="tabs" aria-label="Sections"><div class="wrap">
@@ -151,20 +171,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <main class="wrap">
  <section id="overview">
-  <div class="card banner"><span class="ic">✓</span><div><b id="bannerT"></b><p id="bannerP"></p></div></div>
+  <div class="card period" id="period"></div>
+  <div class="card banner" id="banner"><span class="ic" id="bic">✓</span><div><b id="bannerT"></b><p id="bannerP"></p></div></div>
   <div class="kpis" id="kpis" style="margin-top:16px"></div>
+  <div class="card" id="notesCard" style="margin-top:16px"><ul class="notes" id="notes"></ul></div>
  </section>
 
  <section id="day">
-  <div class="sh"><div><h2>Day at a glance</h2><p>Each bar runs from pickup at the Ananta dock to the clean return. Select a bar for that load's records.</p></div></div>
+  <div class="sh"><div><h2>Day at a glance</h2><p id="daysub">Each bar runs from pickup at the Ananta dock to the clean return. Select a bar for that load's records.</p></div></div>
   <div class="card tlc" style="position:relative"><div id="tl"></div><div class="axis"><i></i><div class="ax" id="ax"></div></div>
-   <div class="legend"><span><i style="background:var(--ok)"></i>Returned on challan</span><span><i style="background:repeating-linear-gradient(45deg,var(--warn) 0 3px,transparent 3px 6px);border:1px solid var(--warn)"></i>Return challan awaiting upload</span></div>
+   <div class="legend"><span><i style="background:var(--ok)"></i>Returned on challan</span><span><i style="background:repeating-linear-gradient(45deg,var(--warn) 0 3px,transparent 3px 6px);border:1px solid var(--warn)"></i>Return not on record</span></div>
    <div class="tip" id="tip"></div></div>
  </section>
 
  <section id="loads">
   <div class="sh"><div><h2>Load log</h2><p>Select any load to view its challans, counts, turnaround and photos.</p></div><span class="chip c-info" id="lcount"></span></div>
-  <div class="card scroll"><table>
+  <div class="card scroll" id="loadCard"><table>
    <thead><tr><th>Load</th><th>Service</th><th>Pickup</th><th class="r">Plates</th><th class="r">Bowls</th><th class="r hide-s">Crates</th><th>Returned</th><th class="r">Turnaround</th><th>Status</th><th class="hide-s">Evidence</th></tr></thead>
    <tbody id="rows"></tbody></table></div>
  </section>
@@ -177,30 +199,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
  <section id="escalations">
   <div class="sh"><div><h2>Escalations &amp; response</h2><p>Every issue raised by the client, timed from the moment it was raised.</p></div></div>
-  <div class="esum">
-   <div class="card kpi"><div class="l">Raised today</div><div class="v">1</div><div class="s">QC observation at Opal</div></div>
-   <div class="card kpi"><div class="l">First response</div><div class="v">&lt;1 <small>min</small></div><div class="s">Raised and answered at 11:08 am</div></div>
-   <div class="card kpi"><div class="l">Corrective plan in writing</div><div class="v">8 <small>min</small></div><div class="s">Evidence videos shared at 16 min</div></div>
-   <div class="card kpi"><div class="l">Open follow-ups</div><div class="v">2</div><div class="s">Root-cause report · added QC staff</div></div>
-  </div>
-  <div class="card inc">
-   <div class="inc-h"><div><span class="id">INC-20261126-01</span><h3>QC lapse observed on returned crockery at Opal</h3><p>Raised by Kunal, Google Ananta, at 11:08 am. Owner: InfinityBox operations head.</p></div><span class="chip c-warn">Contained · root-cause report in progress</span></div>
-   <div class="facts">
-    <div><div class="l">Raised</div><div class="v">11:08 am</div></div>
-    <div><div class="l">Acknowledged</div><div class="v">11:08 am</div></div>
-    <div><div class="l">Double QC in force</div><div class="v">11:26 am</div></div>
-    <div><div class="l">Supervisor on site</div><div class="v">5:48 pm</div></div>
-   </div>
-   <div class="cols">
-    <div><h4>What happened, minute by minute</h4><ol class="steps" id="steps"></ol></div>
-    <div class="actions"><h4>Actions</h4><dl>
-     <dt>Immediate action</dt><dd>Site team re-briefed; every crate checked twice before leaving Opal; QC videos shared in the client group.</dd>
-     <dt>Containment</dt><dd>Despatch held at 1:05 pm until supervisor sign-off; any piece failing inspection sent back for rewash.</dd>
-     <dt>Preventive action</dt><dd>Google has asked for QC staff before every session: 2 on the 3rd-floor café, 2 on the 6th floor, 2 at Opal. Deployment date being confirmed.</dd>
-     <dt>Root cause</dt><dd>Report being prepared for Kunal after the on-site walk-through.</dd>
-    </dl></div>
-   </div>
-  </div>
+  <div class="esum" id="esum"></div>
+  <div id="incs"></div>
  </section>
 
  <section id="reconciliation">
@@ -211,118 +211,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <footer><div class="wrap">
  <span><img src="m/logo-color.png" alt="InfinityBox">Design · build · equip · operate · maintain</span>
- <span>Source: timestamped site records from the Ananta–Opal operation. Times shown are when each record was logged.</span>
+ <span id="foot">Source: timestamped site records from the Ananta–Opal operation. Times shown are when each record was logged.</span>
 </div></footer>
 
 <div class="scrim" id="scrim"></div>
 <aside class="panel" id="panel" aria-label="Load details" aria-hidden="true"><div class="ph-h"><h3 id="pt"></h3><button class="x" id="px" aria-label="Close">×</button></div><div class="pb" id="pb"></div></aside>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Evidence viewer"><button class="lx" id="lbx" aria-label="Close">×</button><button class="nv pv" id="lbp" aria-label="Previous">‹</button><button class="nv nx" id="lbn" aria-label="Next">›</button><div id="lbb"></div><div class="cap" id="lbc"></div></div>
 
-<script>
-{
-const loads=[
- {id:'L-01',meal:'Breakfast',out:'43471',t:'10:11',p:780,b:1800,cr:14,crate:'ranga_1011',dco:'saju_1011',back:'10452',bt:'11:48',dcb:'ju_1148'},
- {id:'L-02',meal:'Breakfast',out:'43472',t:'10:52',p:450,b:1080,cr:8,crate:'ranga_1056',dco:'saju_1052',back:'10453',bt:'13:00',dcb:'ju_1301'},
- {id:'L-03',meal:'Breakfast',out:'43473',t:'11:59',p:510,b:1080,cr:9,crate:'ranga_1202',dco:'saju_1159',back:'10454',bt:'14:52',dcb:'chandan_1748',note:'Held at 1:05 pm for supervisor re-check before release.'},
- {id:'L-04',meal:'Lunch',out:'43474',t:'13:42',p:450,b:1134,cr:12,crate:'ranga_1343',dco:'saju_1342',back:null},
- {id:'L-05',meal:'Lunch',out:'43477',t:'14:12',p:480,b:1428,cr:14,crate:'ranga_1412',dco:'saju_1412',back:'10458',bt:'17:46',dcb:'chandan_1746'},
- {id:'L-06',meal:'Lunch',out:'43478',t:'15:22',p:360,b:1542,cr:11,crate:'ranga_1523',dco:'saju_1522',back:'10457',bt:'17:28',dcb:'samim_1728'},
- {id:'L-07',meal:'Lunch',out:'43479',t:'17:09',p:480,b:2574,cr:17,crate:'ranga_1709',dco:'saju_1709',back:'10459',bt:'20:35',dcb:'samim_2035'},
- {id:'L-08',meal:'Snacks',out:'43481',t:'17:51',p:420,b:360,cr:8,crate:'ranga_1752',dco:'saju_1751',back:'10460',bt:'22:11',dcb:'samim_2211',note:'Returned together with L-09 on one challan.'},
- {id:'L-09',meal:'Dinner',out:'43482',t:'19:41',p:510,b:150,cr:null,crate:null,dco:'saju_1941',back:'10460',bt:'22:11',dcb:'samim_2211',note:'Returned together with L-08 on one challan.'},
- {id:'L-10',meal:'Dinner',out:'43483',t:'21:21',p:360,b:1080,cr:null,crate:'samim_2328',crt:'23:28',dco:'saju_2121',back:'10461',bt:'23:27',dcb:'samim_2327'}];
-const qc=[['v_1124_samim','11:24','Plates checked in crate before despatch',12],['v_1301_opal','13:01','Bowl crate checked before return',7],['v_1319_prewipe','13:19','Pre-wipe straight off the wash line',4],['v_1320_finalwipe','13:20','Final wipe and stacking',5],['v_1328_chandan','13:28','Bowl-by-bowl inspection',18],['v_1448_chandan','14:48','Lunch plates, surface check',16],['v_1742_chandan','17:42','Lunch bowls, crate check',12],['v_1933_samim','19:33','Snack bowls, crate check',25],['v_2053_samim','20:53','Dinner bowls, piece inspection',19],['v_2143_samim','21:43','Bowls packed for return',24]];
-const QCTOTAL=30;
-const steps=[['11:08','Client flags a QC lapse at Opal','raised'],['11:08','InfinityBox ops head responds and directs the site team','< 1 min'],['11:16','Site team confirms corrective plan in writing','8 min'],['11:24','QC check videos of the next despatch shared','16 min'],['11:26','Double QC committed on every load','18 min'],['13:05','Despatch held until supervisor sign-off','1 h 57 m'],['13:19','Pre-wipe and final-wipe steps recorded on video','2 h 11 m'],['17:48','QC supervisor at Ananta for walk-through with client','6 h 40 m'],['19:45','Google requests QC staff before every session; date being confirmed','open']];
-const $=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const mins=t=>{const[a,b]=t.split(':').map(Number);return a*60+b},dur=m=>`${Math.floor(m/60)}h ${String(m%60).padStart(2,'0')}m`,nf=n=>n.toLocaleString('en-IN');
-const t12=t=>{let[h,m]=t.split(':').map(Number);const ap=h>=12?'pm':'am';h=h%12||12;return `${h}:${String(m).padStart(2,'0')} ${ap}`};
-loads.forEach(l=>{l.ta=l.back?mins(l.bt)-mins(l.t):null;l.files=[l.crate,l.dco,l.dcb].filter(Boolean).length});
-const P=loads.reduce((a,l)=>a+l.p,0),B=loads.reduce((a,l)=>a+l.b,0),CR=loads.reduce((a,l)=>a+(l.cr||0),0);
-const ret=loads.filter(l=>l.back),pend=loads.filter(l=>!l.back);
-const RP=ret.reduce((a,l)=>a+l.p,0),RB=ret.reduce((a,l)=>a+l.b,0);
-const avg=Math.round(ret.reduce((a,l)=>a+l.ta,0)/ret.length),fast=Math.min(...ret.map(l=>l.ta));
-const backDCs=[...new Set(ret.map(l=>l.back))];
-$('#bannerT').textContent=`Day closed at 11:28 pm. All ${loads.length} soiled loads were collected, washed and QC-checked.`;
-$('#bannerP').textContent=`${ret.length} of ${loads.length} loads are matched to a return challan; ${pend.map(l=>l.id).join(', ')} is awaiting its challan upload. One client escalation was answered in under a minute and contained the same day.`;
-$('#kpis').innerHTML=[
- ['Pieces processed',nf(P+B),'',`${nf(P)} plates · ${nf(B)} bowls`,'#reconciliation',1],
- ['Loads collected',loads.length,` / ${loads.length}`,'Breakfast, lunch, snacks and dinner','#loads'],
- ['Returned on challan',ret.length,` / ${loads.length}`,`${nf(RP+RB)} pieces · ${backDCs.length} return challans`,'#reconciliation'],
- ['Average turnaround',dur(avg),'',`Pickup to return · fastest ${dur(fast)}`,'#day'],
- ['QC videos recorded',QCTOTAL,'','Across every service, timestamped','#evidence',1],
- ['Escalations',1,'',`First response < 1 min · 0 unanswered`,'#escalations']
-].map(([l,v,d,s,h,a])=>`<a class="card kpi${a?' accent':''}" href="${h}"><div class="l">${l}</div><div class="v">${v}<small>${d}</small></div><div class="s">${s}</div></a>`).join('');
-// timeline
-const T0=10*60,T1=24*60,pc=m=>((m-T0)/(T1-T0)*100).toFixed(2);
-const ticks=[10,12,14,16,18,20,22,24];
-const grid=ticks.slice(1,-1).map(h=>`<span class="grid" style="left:${pc(h*60)}%"></span>`).join('');
-$('#tl').innerHTML=loads.map((l,i)=>{const s=mins(l.t),e=l.back?mins(l.bt):mins(l.t)+90;
- return `<div class="tlrow"><span class="nm">${l.id}<span class="ml"> · ${l.meal}</span></span><div class="track">${grid}<button class="bar${l.back?'':' pend'}" data-i="${i}" style="left:${pc(s)}%;width:${(pc(e)-pc(s)).toFixed(2)}%" aria-label="${l.id} ${l.meal}, pickup ${t12(l.t)}${l.back?', returned '+t12(l.bt):', return challan awaiting upload'}"></button></div></div>`}).join('');
-$('#ax').innerHTML=ticks.map(h=>`<span style="left:${pc(h*60)}%">${h===24?'12 am':h>12?(h-12)+' pm':h===12?'12 pm':h+' am'}</span>`).join('');
-const tip=$('#tip');
-$('#tl').addEventListener('mouseover',e=>{const b=e.target.closest('.bar');if(!b){tip.style.display='none';return}const l=loads[b.dataset.i],r=b.getBoundingClientRect(),c=b.closest('.tlc').getBoundingClientRect();
- tip.textContent=`${l.id} · ${t12(l.t)} → ${l.back?t12(l.bt)+' · '+dur(l.ta):'challan awaiting upload'}`;tip.style.display='block';
- tip.style.left=Math.min(Math.max(r.left-c.left+r.width/2,90),c.width-90)+'px';tip.style.top=(r.top-c.top)+'px'});
-$('#tl').addEventListener('mouseleave',()=>tip.style.display='none');
-$('#tl').addEventListener('click',e=>{const b=e.target.closest('.bar');if(b)openPanel(+b.dataset.i)});
-// table
-const st=l=>l.back?(l.note&&l.id==='L-03'?'<span class="chip c-ok">Returned · re-checked</span>':'<span class="chip c-ok">Returned</span>'):'<span class="chip c-warn">Challan awaiting upload</span>';
-$('#lcount').textContent=`${loads.length} loads · ${CR} crates logged`;
-$('#rows').innerHTML=loads.map((l,i)=>`<tr tabindex="0" data-i="${i}"><td><span class="lid">${l.id}</span></td><td>${l.meal}</td>
- <td>${t12(l.t)}<span class="sub">DC ${l.out}</span></td><td class="r">${nf(l.p)}</td><td class="r">${nf(l.b)}</td><td class="r hide-s">${l.cr??'—'}</td>
- <td>${l.back?`${t12(l.bt)}<span class="sub">DC ${l.back}</span>`:'—'}</td><td class="r">${l.ta?dur(l.ta):'—'}</td><td>${st(l)}</td><td class="hide-s"><span class="link">${l.files} files</span></td></tr>`).join('');
-$('#rows').addEventListener('click',e=>{const r=e.target.closest('tr[data-i]');if(r)openPanel(+r.dataset.i)});
-$('#rows').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('tr[data-i]')){e.preventDefault();openPanel(+e.target.dataset.i)}});
-// evidence
-const ev={qc:qc.map(([k,t,c,d])=>({k,v:1,t,c,d,s:'QC video · Opal'})),
- crate:loads.filter(l=>l.crate).map(l=>({k:l.crate,t:l.crt||l.t,c:`Crates loaded · ${l.id}`,s:l.cr?`${l.cr} crates · ${l.meal}`:l.meal})),
- out:loads.map(l=>({k:l.dco,t:l.t,c:`Challan out · DC ${l.out}`,s:`${l.id} · ${l.meal}`})),
- back:[...new Map(ret.map(l=>[l.back,l])).values()].map(l=>({k:l.dcb,t:l.bt,c:`Challan back · DC ${l.back}`,s:l.back==='10460'?'L-08 + L-09':`${l.id} · ${l.meal}`}))};
-const names={qc:'QC videos',crate:'Crate loading',out:'Challans out',back:'Challans back'};
-$('#evsub').textContent=`${QCTOTAL} QC videos, ${ev.crate.length} crate photos and ${ev.out.length+ev.back.length} delivery challans were logged. A selection of ${qc.length} QC videos is shown.`;
-$('#filters').innerHTML=Object.keys(names).map((k,i)=>`<button data-f="${k}" aria-pressed="${i===0}">${names[k]} (${ev[k].length})</button>`).join('');
-const card=(x,set,i)=>`<button class="ev" data-set="${set}" data-i="${i}"><div class="ph"><img loading="lazy" src="m/${x.k}_t.jpg" alt="">${x.v?`<span class="pl"></span><span class="dur">0:${String(x.d).padStart(2,'0')}</span>`:''}</div><div class="cp"><b>${E(x.c)}</b><span>${t12(x.t)} · ${E(x.s)}</span></div></button>`;
-const showEv=f=>{$('#evgrid').innerHTML=ev[f].map((x,i)=>card(x,f,i)).join('');document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f))};
-$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showEv(b.dataset.f)});showEv('qc');
-// escalation steps
-$('#steps').innerHTML=steps.map(([t,a,d])=>`<li class="${d==='open'?'o':''}"><span class="tm">${t12(t)}</span>${a}<br><span class="d">${d==='raised'?'Raised':d==='open'?'In progress':d+' after it was raised'}</span></li>`).join('');
-// reconciliation
-const PP=pend.reduce((a,l)=>a+l.p,0),PB=pend.reduce((a,l)=>a+l.b,0);
-$('#rec').innerHTML=[['Collected from Ananta',P,B,`${loads.length} loads, ${loads.length} outbound challans`],['Returned on challan',RP,RB,`${ret.length} loads, ${backDCs.length} return challans`],['Awaiting challan upload',PP,PB,pend.map(l=>`${l.id} (${l.meal})`).join(', ')],['Unexplained variance',P-RP-PP,B-RB-PB,'Fully accounted for']]
- .map(([a,p,b,n],i)=>`<tr class="${i===3?'tot':''}"><td>${a}</td><td class="r">${nf(p)}</td><td class="r">${nf(b)}</td><td class="r">${nf(p+b)}</td><td style="color:var(--mu)">${n}</td></tr>`).join('');
-// side panel
-const panel=$('#panel'),scrim=$('#scrim');let lastFocus=null;
-function openPanel(i){const l=loads[i];lastFocus=document.activeElement;$('#pt').textContent=`${l.id} · ${l.meal}`;
- const files=[l.crate?{k:l.crate,t:l.crt||l.t,c:'Crates loaded at Ananta',s:l.cr?l.cr+' crates':''}:null,{k:l.dco,t:l.t,c:`Challan out · DC ${l.out}`,s:'Pickup'},l.back?{k:l.dcb,t:l.bt,c:`Challan back · DC ${l.back}`,s:'Return'}:null];
- window._pset=files.filter(Boolean);
- $('#pb').innerHTML=`${st(l)}<div class="trio"><div><b>${nf(l.p)}</b><span>Plates</span></div><div><b>${nf(l.b)}</b><span>Bowls</span></div><div><b>${l.cr??'—'}</b><span>Crates</span></div></div>
- <h4>Load movement</h4><ol class="steps"><li><span class="tm">${t12(l.t)}</span>Collected at Ananta dock<br><span class="d">Outbound challan DC ${l.out}</span></li>
- <li><span class="tm">—</span>Washed and QC-checked at Opal<br><span class="d">Double QC on every crate from 11:26 am</span></li>
- ${l.back?`<li><span class="tm">${t12(l.bt)}</span>Returned clean to Ananta<br><span class="d">Return challan DC ${l.back} · turnaround ${dur(l.ta)}</span></li>`:`<li class="o"><span class="tm">—</span>Return challan awaiting upload</li>`}</ol>
- ${l.note?`<p style="font-size:14px;color:var(--mu);margin:0">${l.note}</p>`:''}
- <h4>Linked evidence</h4><div class="grid2">${files.map((x,j)=>x?card(x,'_p',window._pset.indexOf(x)):`<div class="ev missing"><div class="ph">${j===0?'Not photographed':'Awaiting upload'}</div><div class="cp"><b>${j===0?'Crate photo':'Challan back'}</b><span>—</span></div></div>`).join('')}</div>`;
- panel.classList.add('on');scrim.classList.add('on');panel.setAttribute('aria-hidden','false');$('#px').focus()}
-const closePanel=()=>{panel.classList.remove('on');scrim.classList.remove('on');panel.setAttribute('aria-hidden','true');lastFocus&&lastFocus.focus()};
-$('#px').onclick=closePanel;scrim.onclick=closePanel;
-// lightbox
-const lb=$('#lb');let cur={set:null,i:0};
-const show=()=>{const arr=cur.set==='_p'?window._pset:ev[cur.set],x=arr[cur.i];
- $('#lbb').innerHTML=x.v?`<video src="m/${x.k}.mp4" controls playsinline></video>`:`<img src="m/${x.k}.jpg" alt="">`;
- $('#lbc').textContent=`${x.c} · ${t12(x.t)} · ${x.s}   (${cur.i+1} of ${arr.length})`;
- $('#lbp').style.visibility=$('#lbn').style.visibility=arr.length>1?'visible':'hidden'};
-document.addEventListener('click',e=>{const b=e.target.closest('.ev[data-set]');if(!b)return;cur={set:b.dataset.set,i:+b.dataset.i};show();lb.classList.add('on');$('#lbx').focus()});
-const step=d=>{const arr=cur.set==='_p'?window._pset:ev[cur.set];cur.i=(cur.i+d+arr.length)%arr.length;show()};
-$('#lbp').onclick=()=>step(-1);$('#lbn').onclick=()=>step(1);
-const closeLb=()=>{lb.classList.remove('on');$('#lbb').innerHTML=''};$('#lbx').onclick=closeLb;
-lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
-document.addEventListener('keydown',e=>{if(lb.classList.contains('on')){if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)}else if(e.key==='Escape'&&panel.classList.contains('on'))closePanel()});
-// nav highlight
-const links=[...document.querySelectorAll('nav.tabs a')];
-const secs=['overview','loads','evidence','escalations','reconciliation'].map(id=>document.getElementById(id));
-const hl=()=>{let cur=secs[0];for(const x of secs){if(x.getBoundingClientRect().top<140)cur=x}if(innerHeight+scrollY>=document.body.scrollHeight-4)cur=secs[secs.length-1];links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur.id))};
-addEventListener('scroll',hl,{passive:true});hl();
-}
-</script>
+<script src="app.js"></script>
 </body>
 </html>

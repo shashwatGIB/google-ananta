@@ -1,0 +1,617 @@
+{
+ "site": "Google Ananta, Bengaluru",
+ "updated": "2026-11-30T01:30:00+05:30",
+ "days": [
+  {
+   "date": "2026-11-26",
+   "closed": "11:28 pm",
+   "status": {
+    "kind": "ok",
+    "title": "Day closed at 11:28 pm. All 10 soiled loads were collected, washed and QC-checked.",
+    "text": "9 of 10 loads are matched to a return challan; L-04 is awaiting its challan upload. One client escalation was answered in under a minute and contained the same day."
+   },
+   "loads": [
+    {
+     "id": "L-01",
+     "meal": "Breakfast",
+     "out": "43471",
+     "t": "10:11",
+     "p": 780,
+     "b": 1800,
+     "cr": 14,
+     "crate": "ranga_1011",
+     "dco": "saju_1011",
+     "back": "10452",
+     "bt": "11:48",
+     "dcb": "ju_1148"
+    },
+    {
+     "id": "L-02",
+     "meal": "Breakfast",
+     "out": "43472",
+     "t": "10:52",
+     "p": 450,
+     "b": 1080,
+     "cr": 8,
+     "crate": "ranga_1056",
+     "dco": "saju_1052",
+     "back": "10453",
+     "bt": "13:00",
+     "dcb": "ju_1301"
+    },
+    {
+     "id": "L-03",
+     "meal": "Breakfast",
+     "out": "43473",
+     "t": "11:59",
+     "p": 510,
+     "b": 1080,
+     "cr": 9,
+     "crate": "ranga_1202",
+     "dco": "saju_1159",
+     "back": "10454",
+     "bt": "14:52",
+     "dcb": "chandan_1748",
+     "note": "Held at 1:05 pm for supervisor re-check before release.",
+     "tag": "Returned · re-checked"
+    },
+    {
+     "id": "L-04",
+     "meal": "Lunch",
+     "out": "43474",
+     "t": "13:42",
+     "p": 450,
+     "b": 1134,
+     "cr": 12,
+     "crate": "ranga_1343",
+     "dco": "saju_1342"
+    },
+    {
+     "id": "L-05",
+     "meal": "Lunch",
+     "out": "43477",
+     "t": "14:12",
+     "p": 480,
+     "b": 1428,
+     "cr": 14,
+     "crate": "ranga_1412",
+     "dco": "saju_1412",
+     "back": "10458",
+     "bt": "17:46",
+     "dcb": "chandan_1746"
+    },
+    {
+     "id": "L-06",
+     "meal": "Lunch",
+     "out": "43478",
+     "t": "15:22",
+     "p": 360,
+     "b": 1542,
+     "cr": 11,
+     "crate": "ranga_1523",
+     "dco": "saju_1522",
+     "back": "10457",
+     "bt": "17:28",
+     "dcb": "samim_1728"
+    },
+    {
+     "id": "L-07",
+     "meal": "Lunch",
+     "out": "43479",
+     "t": "17:09",
+     "p": 480,
+     "b": 2574,
+     "cr": 17,
+     "crate": "ranga_1709",
+     "dco": "saju_1709",
+     "back": "10459",
+     "bt": "20:35",
+     "dcb": "samim_2035"
+    },
+    {
+     "id": "L-08",
+     "meal": "Snacks",
+     "out": "43481",
+     "t": "17:51",
+     "p": 420,
+     "b": 360,
+     "cr": 8,
+     "crate": "ranga_1752",
+     "dco": "saju_1751",
+     "back": "10460",
+     "bt": "22:11",
+     "dcb": "samim_2211",
+     "note": "Returned together with L-09 on one challan.",
+     "backLabel": "L-08 + L-09"
+    },
+    {
+     "id": "L-09",
+     "meal": "Dinner",
+     "out": "43482",
+     "t": "19:41",
+     "p": 510,
+     "b": 150,
+     "cr": null,
+     "dco": "saju_1941",
+     "back": "10460",
+     "bt": "22:11",
+     "dcb": "samim_2211",
+     "note": "Returned together with L-08 on one challan."
+    },
+    {
+     "id": "L-10",
+     "meal": "Dinner",
+     "out": "43483",
+     "t": "21:21",
+     "p": 360,
+     "b": 1080,
+     "cr": null,
+     "crate": "samim_2328",
+     "crt": "23:28",
+     "dco": "saju_2121",
+     "back": "10461",
+     "bt": "23:27",
+     "dcb": "samim_2327"
+    }
+   ],
+   "qcTotal": 30,
+   "qc": [
+    {
+     "k": "v_1124_samim",
+     "t": "11:24",
+     "c": "Plates checked in crate before despatch",
+     "d": 12,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "v_1301_opal",
+     "t": "13:01",
+     "c": "Bowl crate checked before return",
+     "d": 7,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "v_1319_prewipe",
+     "t": "13:19",
+     "c": "Pre-wipe straight off the wash line",
+     "d": 4,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "v_1320_finalwipe",
+     "t": "13:20",
+     "c": "Final wipe and stacking",
+     "d": 5,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "v_1328_chandan",
+     "t": "13:28",
+     "c": "Bowl-by-bowl inspection",
+     "d": 18,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "v_1448_chandan",
+     "t": "14:48",
+     "c": "Lunch plates, surface check",
+     "d": 16,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "v_1742_chandan",
+     "t": "17:42",
+     "c": "Lunch bowls, crate check",
+     "d": 12,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "v_1933_samim",
+     "t": "19:33",
+     "c": "Snack bowls, crate check",
+     "d": 25,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "v_2053_samim",
+     "t": "20:53",
+     "c": "Dinner bowls, piece inspection",
+     "d": 19,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "v_2143_samim",
+     "t": "21:43",
+     "c": "Bowls packed for return",
+     "d": 24,
+     "s": "QC video · Opal"
+    }
+   ],
+   "process": [],
+   "escalations": [
+    {
+     "id": "INC-20261126-01",
+     "title": "QC lapse observed on returned crockery at Opal",
+     "by": "Raised by Kunal, Google Ananta, at 11:08 am. Owner: InfinityBox operations head.",
+     "chip": "Contained · floor QC live since 29 Nov · root-cause report pending",
+     "kind": "warn",
+     "facts": [
+      [
+       "Raised",
+       "11:08 am"
+      ],
+      [
+       "Acknowledged",
+       "11:08 am"
+      ],
+      [
+       "Double QC in force",
+       "11:26 am"
+      ],
+      [
+       "Supervisor on site",
+       "5:48 pm"
+      ]
+     ],
+     "summary": [
+      [
+       "First response",
+       "<1",
+       "min",
+       "Raised and answered at 11:08 am"
+      ],
+      [
+       "Corrective plan in writing",
+       "8",
+       "min",
+       "Evidence videos shared at 16 min"
+      ]
+     ],
+     "steps": [
+      [
+       "11:08",
+       "Client flags a QC lapse at Opal",
+       "Raised"
+      ],
+      [
+       "11:08",
+       "InfinityBox ops head responds and directs the site team",
+       "< 1 min after it was raised"
+      ],
+      [
+       "11:16",
+       "Site team confirms corrective plan in writing",
+       "8 min after it was raised"
+      ],
+      [
+       "11:24",
+       "QC check videos of the next despatch shared",
+       "16 min after it was raised"
+      ],
+      [
+       "11:26",
+       "Double QC committed on every load",
+       "18 min after it was raised"
+      ],
+      [
+       "13:05",
+       "Despatch held until supervisor sign-off",
+       "1 h 57 m after it was raised"
+      ],
+      [
+       "13:19",
+       "Pre-wipe and final-wipe steps recorded on video",
+       "2 h 11 m after it was raised"
+      ],
+      [
+       "17:48",
+       "QC supervisor at Ananta for walk-through with client",
+       "6 h 40 m after it was raised"
+      ],
+      [
+       "19:45",
+       "Google requests QC staff before every session",
+       "Same day"
+      ],
+      [
+       "29 Nov 23:17",
+       "QC checks running on the Ananta 3rd floor; 6th floor from 11:41 pm",
+       "Update, 29 Nov"
+      ],
+      [
+       "",
+       "Root-cause report to Kunal",
+       "Pending",
+       "open"
+      ]
+     ],
+     "actions": [
+      [
+       "Immediate action",
+       "Site team re-briefed; every crate checked twice before leaving Opal; QC videos shared in the client group."
+      ],
+      [
+       "Containment",
+       "Despatch held at 1:05 pm until supervisor sign-off; any piece failing inspection sent back for rewash."
+      ],
+      [
+       "Preventive action",
+       "Google asked for QC staff before every session (2 on the 3rd-floor café, 2 on the 6th floor, 2 at Opal). Floor QC at Ananta running from 29 Nov night."
+      ],
+      [
+       "Root cause",
+       "Report being prepared for Kunal after the on-site walk-through."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "closed": null,
+   "status": {
+    "kind": "warn",
+    "title": "6 soiled loads collected from Ananta and sent to Opal, 11:11 am to 5:05 pm.",
+    "text": "Return challans and return times were not posted for this day, so turnaround cannot be shown. One QC escalation was answered in 5 minutes. Colour-coded crate labels were introduced."
+   },
+   "loads": [
+    {
+     "id": "L-01",
+     "meal": "Breakfast",
+     "t": "11:11",
+     "p": 780,
+     "b": 2160,
+     "cr": 15,
+     "crate": "r27_1111"
+    },
+    {
+     "id": "L-02",
+     "meal": "Breakfast",
+     "t": "11:31",
+     "p": 800,
+     "b": 560,
+     "cr": 12,
+     "crate": "r27_1131"
+    },
+    {
+     "id": "L-03",
+     "meal": "Lunch",
+     "t": "13:52",
+     "p": 570,
+     "b": 1284,
+     "cr": 14,
+     "crate": "r27_1352"
+    },
+    {
+     "id": "L-04",
+     "meal": "Lunch",
+     "t": "15:06",
+     "p": 630,
+     "b": 1594,
+     "cr": 17,
+     "crate": "r27_1506"
+    },
+    {
+     "id": "L-05",
+     "meal": "Lunch",
+     "t": "16:37",
+     "p": 320,
+     "b": 1752,
+     "cr": 13,
+     "crate": "r27_1637"
+    },
+    {
+     "id": "L-06",
+     "meal": "Lunch",
+     "out": "43489",
+     "t": "16:57",
+     "p": 360,
+     "b": 1734,
+     "cr": 12,
+     "crate": "r27_1657",
+     "dco": "ju27_1708",
+     "note": "Sent in two parts: 180 plates, 1,734 bowls, 9 crates at 4:57 pm, then 180 plates, 3 crates at 5:05 pm."
+    }
+   ],
+   "qcTotal": 0,
+   "qc": [],
+   "process": [
+    {
+     "k": "prabhu27_1628a",
+     "t": "16:28",
+     "c": "Red label: soiled, to Opal",
+     "s": "New crate labels"
+    },
+    {
+     "k": "prabhu27_1628b",
+     "t": "16:28",
+     "c": "Green label: clean, to Ananta floors",
+     "s": "New crate labels"
+    },
+    {
+     "k": "chandan27_1732",
+     "t": "17:32",
+     "c": "Clean load returned with red labels",
+     "s": "Label policy being aligned"
+    }
+   ],
+   "notes": [
+    "4:28 pm: colour-coded crate labels introduced. Red = soiled, going to Opal; green = clean, going up to the Ananta floors.",
+    "5:32 pm: one clean, QC-checked load reached Ananta still carrying red labels; the label policy is being aligned with the Opal team."
+   ],
+   "escalations": [
+    {
+     "id": "INC-20261127-01",
+     "title": "QC check not done at Opal before crockery was sent to Ananta",
+     "by": "Raised by the Opal site team at 1:07 pm. Owner: InfinityBox site lead.",
+     "chip": "Responded in 5 min · closure not recorded",
+     "kind": "warn",
+     "facts": [
+      [
+       "First flagged",
+       "11:54 am"
+      ],
+      [
+       "Raised",
+       "1:07 pm"
+      ],
+      [
+       "Responded",
+       "1:12 pm"
+      ],
+      [
+       "Response time",
+       "5 min"
+      ]
+     ],
+     "summary": [
+      [
+       "First response",
+       "5",
+       "min",
+       "Raised 1:07 pm, answered 1:12 pm"
+      ],
+      [
+       "Follow-up",
+       "44",
+       "min",
+       "Ananta dock chased the breakfast return"
+      ]
+     ],
+     "steps": [
+      [
+       "11:54",
+       "Opal team: lot received, washing started, waiting for the QC in-charge",
+       "First flagged"
+      ],
+      [
+       "12:20",
+       "Opal team: wiping in progress, still waiting for QC",
+       "26 min later"
+      ],
+      [
+       "13:07",
+       "Opal team sends wiped crockery to Ananta and flags that InfinityBox QC was not done",
+       "Raised"
+      ],
+      [
+       "13:12",
+       "InfinityBox site lead: QC supervisor at Opal assigned; Ananta team to check every piece before the buffet",
+       "5 min after it was raised"
+      ],
+      [
+       "13:51",
+       "Ananta dock follows up: breakfast crockery not yet back from Opal",
+       "44 min after it was raised"
+      ],
+      [
+       "29 Nov 23:17",
+       "QC checks running on the Ananta 3rd and 6th floors",
+       "Update, 29 Nov"
+      ],
+      [
+       "",
+       "Closure confirmation",
+       "Not recorded",
+       "open"
+      ]
+     ],
+     "actions": [
+      [
+       "Immediate action",
+       "QC supervisor at Opal assigned to the waiting lots; InfinityBox team at Ananta to check every piece before it reaches the buffet."
+      ],
+      [
+       "Preventive action",
+       "Floor-level QC at Ananta (3rd and 6th floors) running from 29 Nov night."
+      ],
+      [
+       "Root cause",
+       "Not recorded in the site records."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "closed": null,
+   "status": {
+    "kind": "info",
+    "title": "No loads logged.",
+    "text": "No pickups, returns or QC checks were recorded in the site records for Saturday 28 November."
+   },
+   "loads": [],
+   "qcTotal": 0,
+   "qc": [],
+   "process": [],
+   "escalations": []
+  },
+  {
+   "date": "2026-11-29",
+   "closed": null,
+   "status": {
+    "kind": "ok",
+    "title": "No loads collected. Floor-level QC started at Ananta tonight.",
+    "text": "From 11:17 pm the InfinityBox team checked crockery on the Ananta 3rd floor, and on the 6th floor from 11:41 pm, ahead of Monday service. This is the floor QC Google asked for on 26 Nov."
+   },
+   "loads": [],
+   "qcTotal": 5,
+   "qc": [
+    {
+     "k": "v29_2317_3f",
+     "t": "23:17",
+     "c": "3rd floor: plate surface check",
+     "d": 33,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "v29_2317b_3f",
+     "t": "23:17",
+     "c": "3rd floor: bowl inspection",
+     "d": 24,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "v29_2319_3f",
+     "t": "23:19",
+     "c": "3rd floor: plate wipe and check",
+     "d": 13,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "v29_2341_6f",
+     "t": "23:41",
+     "c": "6th floor: QC starts",
+     "d": 11,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "v29_2349_6f",
+     "t": "23:49",
+     "c": "6th floor: plate wipe and check",
+     "d": 44,
+     "s": "QC video · Ananta"
+    }
+   ],
+   "process": [
+    {
+     "k": "x30_0005",
+     "t": "00:05",
+     "c": "Checked plates racked for Monday",
+     "s": "Ananta · 30 Nov, 12:05 am"
+    },
+    {
+     "k": "x30_0006",
+     "t": "00:06",
+     "c": "Checked plates and bowls racked",
+     "s": "Ananta · 30 Nov, 12:06 am"
+    }
+   ],
+   "notes": [
+    "Monday first-shift roster shared at 11:53 pm: 7 at Ananta, 6 at Opal (including a supervisor), plus the vehicle crew."
+   ],
+   "escalations": []
+  }
+ ]
+}
