@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-01T00:47:44+05:30",
+ "updated": "2026-12-02T00:49:02+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -515,6 +515,11 @@
        "Update, 30 Nov"
       ],
       [
+       "01 Dec 21:55",
+       "Floor QC on the Ananta 3rd and 6th floors through the day; breakfast and lunch crockery signed off on both floors by 9:55 pm",
+       "Update, 1 Dec"
+      ],
+      [
        "",
        "Closure confirmation",
        "Not recorded",
@@ -528,7 +533,7 @@
       ],
       [
        "Preventive action",
-       "Floor-level QC at Ananta (3rd and 6th floors) running from 29 Nov night, and before lunch service on 30 Nov."
+       "Floor-level QC at Ananta (3rd and 6th floors) running from 29 Nov night, and through the day on 30 Nov and 1 Dec."
       ],
       [
        "Root cause",
@@ -830,6 +835,295 @@
       [
        "Root cause",
        "Not recorded in the site records."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "closed": "11:37 pm",
+   "status": {
+    "kind": "warn",
+    "title": "7 soiled loads collected from Ananta, 10:50 am to 9:42 pm; 4 returned from Opal with challans, the last at 11:37 pm.",
+    "text": "Return challans for L-02, L-03 and L-04 (12:16 pm to 3:36 pm) were not posted. Floor QC ran on the Ananta 3rd and 6th floors through the day; a query from the Google Ananta team at 9:25 am about the team's arrival was answered in 11 minutes."
+   },
+   "loads": [
+    {
+     "id": "L-01",
+     "meal": "Breakfast",
+     "t": "10:50",
+     "p": 900,
+     "b": 1800,
+     "cr": 15,
+     "crate": "r1201_1050",
+     "back": "10923",
+     "bt": "12:33",
+     "dcb": "dcb1201_1233"
+    },
+    {
+     "id": "L-02",
+     "meal": "Breakfast",
+     "t": "12:16",
+     "p": 720,
+     "b": 2160,
+     "cr": 14,
+     "crate": "r1201_1216"
+    },
+    {
+     "id": "L-03",
+     "meal": "Lunch",
+     "t": "13:58",
+     "p": 810,
+     "b": 966,
+     "cr": 16,
+     "crate": "r1201_1358"
+    },
+    {
+     "id": "L-04",
+     "meal": "Lunch",
+     "t": "15:36",
+     "p": 600,
+     "b": 2106,
+     "cr": 18,
+     "crate": "r1201_1536"
+    },
+    {
+     "id": "L-05",
+     "meal": "Lunch",
+     "t": "17:09",
+     "p": 480,
+     "b": 2892,
+     "cr": 18,
+     "crate": "r1201_1709",
+     "out": "43500",
+     "dco": "dco1201_1707",
+     "back": "10463",
+     "bt": "19:46",
+     "dcb": "dcb1201_1946",
+     "note": "The return challan lists 2,890 bowls and 17 crates against 2,892 bowls and 18 crates at pickup; plate counts match. The outbound challan is dated 01-11-2026 on the form."
+    },
+    {
+     "id": "L-06",
+     "meal": "Not stated",
+     "t": "18:53",
+     "p": 542,
+     "b": 2850,
+     "cr": 19,
+     "out": "10501",
+     "dco": "dco1201_1853",
+     "back": "10464",
+     "bt": "22:00",
+     "dcb": "dcb1201_2200",
+     "note": "No pickup post with a crate photo for this load; it is recorded from its outbound challan (time written 6:50 pm, 9 crates of plates and 10 of bowls). Plate, bowl and crate counts match on return."
+    },
+    {
+     "id": "L-07",
+     "meal": "Not stated",
+     "t": "21:42",
+     "p": 800,
+     "b": 670,
+     "cr": 18,
+     "out": "10502",
+     "dco": "dco1201_2142",
+     "back": "10465",
+     "bt": "23:37",
+     "dcb": "dcb1201_2337",
+     "note": "No pickup post with a crate photo for this load; it is recorded from its outbound challan (10 crates of plates and 8 of bowls; dated 1-11-2026 on the form). Plate, bowl and crate counts match on return; the return challan records 1 broken item."
+    }
+   ],
+   "qcTotal": 8,
+   "qc": [
+    {
+     "k": "qc1201_0950",
+     "t": "09:50",
+     "c": "6th floor: bowls wiped and checked in crate",
+     "d": 18,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1201_1019",
+     "t": "10:19",
+     "c": "3rd floor: bowl-by-bowl inspection before lunch",
+     "d": 13,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1201_1052",
+     "t": "10:52",
+     "c": "Pink plates wiped and checked, front and back",
+     "d": 25,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1201_1101",
+     "t": "11:01",
+     "c": "Pink plates and bowls checked and racked for lunch",
+     "d": 4,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1201_1446",
+     "t": "14:46",
+     "c": "3rd floor: dinner plates checked on the rack",
+     "d": 8,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1201_1447",
+     "t": "14:47",
+     "c": "3rd floor: dinner bowls checked in tray",
+     "d": 9,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1201_1447b",
+     "t": "14:47",
+     "c": "3rd floor: bowl-by-bowl inspection for dinner",
+     "d": 14,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1201_1512",
+     "t": "15:12",
+     "c": "6th floor: breakfast crockery checked and racked",
+     "d": 2,
+     "s": "QC video · Ananta"
+    }
+   ],
+   "process": [
+    {
+     "k": "p1201_1133",
+     "t": "11:33",
+     "c": "QC-checked green plates racked for lunch",
+     "s": "Ananta floor"
+    },
+    {
+     "k": "p1201_1233",
+     "t": "12:33",
+     "c": "Returned crate taped shut with a green (clean) label",
+     "s": "Crate labels"
+    },
+    {
+     "k": "p1201_1449",
+     "t": "14:49",
+     "c": "3rd floor: racks after dinner crockery QC",
+     "s": "Ananta 3rd floor"
+    },
+    {
+     "k": "p1201_2154",
+     "t": "21:54",
+     "c": "6th floor: breakfast and lunch crockery checked and racked",
+     "s": "Ananta 6th floor"
+    },
+    {
+     "k": "p1201_2155",
+     "t": "21:55",
+     "c": "3rd floor: breakfast and lunch crockery checked and racked",
+     "s": "Ananta 3rd floor"
+    }
+   ],
+   "notes": [
+    "Floor QC: 6th floor checks from 9:50 am; 3rd floor lunch crockery signed off at 11:43 am and dinner crockery at 2:48 pm; 6th floor breakfast crockery signed off at 3:12 pm. Breakfast and lunch crockery on both floors was signed off as QC done at 9:54 to 9:55 pm.",
+    "Return challans were posted for 4 of 7 loads (DC 10923, 10463, 10464, 10465). Return challans for L-02, L-03 and L-04 were not posted.",
+    "Outbound challans were posted for L-05, L-06 and L-07 (DC 43500, 10501, 10502), and not posted for L-01 to L-04.",
+    "L-06 and L-07 have no pickup post with a crate photo; they are recorded from their outbound challans.",
+    "Wednesday first-shift roster shared at 10:20 pm: 7 at Ananta, 6 at Opal."
+   ],
+   "escalations": [
+    {
+     "id": "INC-20261201-01",
+     "title": "InfinityBox floor team not seen at Ananta at the start of the shift",
+     "by": "Raised by the Google Ananta team at 9:25 am. Owner: InfinityBox site lead.",
+     "chip": "Responded in 11 min · team in place 9:36 am · root cause not recorded",
+     "kind": "ok",
+     "facts": [
+      [
+       "First flagged",
+       "9:02 am"
+      ],
+      [
+       "Raised",
+       "9:25 am"
+      ],
+      [
+       "Responded",
+       "9:36 am"
+      ],
+      [
+       "Response time",
+       "11 min"
+      ]
+     ],
+     "summary": [
+      [
+       "First response",
+       "11",
+       "min",
+       "Raised 9:25 am, answered 9:36 am"
+      ],
+      [
+       "First QC video",
+       "25",
+       "min",
+       "6th floor QC video posted at 9:50 am"
+      ]
+     ],
+     "steps": [
+      [
+       "09:02",
+       "InfinityBox team: two crew members waiting at the security gate without an entry email",
+       "First flagged"
+      ],
+      [
+       "09:14",
+       "InfinityBox team requests the crew's details to arrange entry",
+       "12 min later"
+      ],
+      [
+       "09:17",
+       "Google Ananta team asks for the full team list every day to arrange entry",
+       "Request"
+      ],
+      [
+       "09:25",
+       "Google Ananta team: no one from the InfinityBox team has arrived; follows up at 9:26 am that it is already late",
+       "Raised"
+      ],
+      [
+       "09:36",
+       "InfinityBox site lead: team is in place and starting QC",
+       "11 min after it was raised"
+      ],
+      [
+       "09:50",
+       "QC video posted from the Ananta 6th floor",
+       "25 min after it was raised"
+      ],
+      [
+       "22:20",
+       "Next-day roster for Ananta and Opal shared in the group for the Google Ananta team",
+       "Action"
+      ],
+      [
+       "",
+       "Root cause and preventive step",
+       "Not recorded",
+       "open"
+      ]
+     ],
+     "actions": [
+      [
+       "Immediate action",
+       "Team confirmed in place at 9:36 am; QC under way on the 3rd and 6th floors by 9:41 am."
+      ],
+      [
+       "Preventive action",
+       "Next-day roster shared with the Google Ananta team at 10:20 pm on 1 Dec, on request, so entry can be arranged in advance. A standing daily process is not recorded."
+      ],
+      [
+       "Root cause",
+       "Not confirmed in the site records. Two crew members were waiting at the security gate for entry at 9:02 am."
       ]
      ]
     }
