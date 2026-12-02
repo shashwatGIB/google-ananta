@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-02T00:49:02+05:30",
+ "updated": "2026-12-03T00:49:44+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -1035,7 +1035,7 @@
      "id": "INC-20261201-01",
      "title": "InfinityBox floor team not seen at Ananta at the start of the shift",
      "by": "Raised by the Google Ananta team at 9:25 am. Owner: InfinityBox site lead.",
-     "chip": "Responded in 11 min · team in place 9:36 am · root cause not recorded",
+     "chip": "Responded in 11 min · entry access issued to 31 Dec · root cause not recorded",
      "kind": "ok",
      "facts": [
       [
@@ -1106,6 +1106,11 @@
        "Action"
       ],
       [
+       "02 Dec 05:26",
+       "Google Ananta team confirms the entry-access email has been sent for the listed InfinityBox team, valid to 31 Dec, with names updated",
+       "Update, 02 Dec"
+      ],
+      [
        "",
        "Root cause and preventive step",
        "Not recorded",
@@ -1119,11 +1124,370 @@
       ],
       [
        "Preventive action",
-       "Next-day roster shared with the Google Ananta team at 10:20 pm on 1 Dec, on request, so entry can be arranged in advance. A standing daily process is not recorded."
+       "Next-day roster shared with the Google Ananta team at 10:20 pm on 1 Dec, on request. The Google Ananta team issued entry access for the listed team up to 31 Dec (confirmed 5:26 am on 2 Dec)."
       ],
       [
        "Root cause",
        "Not confirmed in the site records. Two crew members were waiting at the security gate for entry at 9:02 am."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "closed": "11:29 pm",
+   "status": {
+    "kind": "warn",
+    "title": "7 soiled loads collected from Ananta, 10:14 am to 9:43 pm; 6 returned from Opal on 5 challans, the last at 11:29 pm.",
+    "text": "The return challan for L-02 (breakfast, 11:33 am) was not posted. Two queries from the Google Ananta team, on crate labels (9:37 am) and staff medical certificates (11:57 am), were each answered in 12 minutes and remain open."
+   },
+   "loads": [
+    {
+     "id": "L-01",
+     "meal": "Breakfast",
+     "t": "10:14",
+     "p": 930,
+     "b": 1080,
+     "cr": 14,
+     "crate": "r1202_1014",
+     "back": "10466",
+     "bt": "12:13",
+     "dcb": "dcb1202_1213",
+     "note": "Plate, bowl and crate counts match on return."
+    },
+    {
+     "id": "L-02",
+     "meal": "Breakfast",
+     "t": "11:33",
+     "p": 900,
+     "b": 2880,
+     "cr": 18,
+     "crate": "r1202_1133"
+    },
+    {
+     "id": "L-03",
+     "meal": "Not stated",
+     "t": "14:24",
+     "p": 900,
+     "b": 1284,
+     "cr": 18,
+     "back": "10468",
+     "bt": "16:55",
+     "dcb": "dcb1202_1655",
+     "note": "The crate photo posted with this load repeats the L-02 photo, so it is not shown. Plate, bowl and crate counts match on return; the return challan is dated 02-11-2026 on the form."
+    },
+    {
+     "id": "L-04",
+     "meal": "Not stated",
+     "t": "15:27",
+     "p": 660,
+     "b": 1896,
+     "cr": 18,
+     "crate": "r1202_1527",
+     "back": "10469",
+     "bt": "18:36",
+     "dcb": "dcb1202_1836",
+     "note": "Plate, bowl and crate counts match on return."
+    },
+    {
+     "id": "L-05",
+     "meal": "Not stated",
+     "t": "17:25",
+     "p": 390,
+     "b": 3420,
+     "cr": 18,
+     "crate": "r1202_1725",
+     "out": "10508",
+     "dco": "dco1202_1725",
+     "back": "10470",
+     "bt": "19:31",
+     "dcb": "dcb1202_1931",
+     "note": "Plate, bowl and crate counts match on return. The outbound challan is dated 2-11-2026 on the form."
+    },
+    {
+     "id": "L-06",
+     "meal": "Not stated",
+     "t": "18:57",
+     "p": 230,
+     "b": 1080,
+     "cr": 7,
+     "out": "10509",
+     "dco": "dco1202_1857",
+     "back": "10474",
+     "bt": "23:29",
+     "dcb": "dcb1202_2329",
+     "backLabel": "L-06 + L-07",
+     "note": "No pickup post with a crate photo for this load; it is recorded from its outbound challan (time written 6:56 pm, 4 crates of plates and 3 of bowls; dated 2-11-2026 on the form). Return challan DC 10474 covers L-06 and L-07 together: 770 plates, 2,880 bowls and 19 crates, matching the two outbound challans combined."
+    },
+    {
+     "id": "L-07",
+     "meal": "Not stated",
+     "t": "21:43",
+     "p": 540,
+     "b": 1800,
+     "cr": 12,
+     "out": "10510",
+     "dco": "dco1202_2143",
+     "back": "10474",
+     "bt": "23:29",
+     "dcb": "dcb1202_2329",
+     "backLabel": "L-06 + L-07",
+     "note": "No pickup post with a crate photo for this load; it is recorded from its outbound challan (time written 9:38 pm, 7 crates of plates and 5 of bowls; dated 2-11-2026 on the form). Returned with L-06 on DC 10474."
+    }
+   ],
+   "qcTotal": 7,
+   "qc": [
+    {
+     "k": "qc1202_0807",
+     "t": "08:07",
+     "c": "3rd floor: remaining breakfast bowls wiped and checked in crate",
+     "d": 8,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1202_0808",
+     "t": "08:08",
+     "c": "6th floor: bowl-by-bowl inspection of breakfast bowls",
+     "d": 24,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1202_1211",
+     "t": "12:11",
+     "c": "Bowls checked in crate before despatch",
+     "d": 7,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "qc1202_1211b",
+     "t": "12:11",
+     "c": "Plates checked in crate, front and back",
+     "d": 9,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "qc1202_1211c",
+     "t": "12:11",
+     "c": "Green plates checked in crate before despatch",
+     "d": 10,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "qc1202_1349",
+     "t": "13:49",
+     "c": "Plates checked plate by plate on the rack",
+     "d": 25,
+     "s": "QC video · Opal"
+    }
+   ],
+   "process": [
+    {
+     "k": "p1202_1120",
+     "t": "11:20",
+     "c": "3rd floor: QC-checked plates racked for lunch",
+     "s": "Ananta 3rd floor"
+    },
+    {
+     "k": "p1202_1211",
+     "t": "12:11",
+     "c": "Checked crate taped shut with a green label",
+     "s": "Crate labels"
+    },
+    {
+     "k": "p1202_1213",
+     "t": "12:13",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1202_1638",
+     "t": "16:38",
+     "c": "3rd floor: dinner and breakfast crockery checked and racked",
+     "s": "Ananta 3rd floor"
+    },
+    {
+     "k": "p1202_1643",
+     "t": "16:43",
+     "c": "3rd floor: racks after QC",
+     "s": "Ananta 3rd floor"
+    },
+    {
+     "k": "dcb1202_2116",
+     "t": "21:16",
+     "c": "Return challan DC 10473 (660 plates, 2,112 bowls, 17 crates)",
+     "s": "Return challan · not matched to a pickup on record"
+    }
+   ],
+   "notes": [
+    "Floor QC: breakfast bowl checks on the Ananta 3rd and 6th floors from 7:52 am; on the 6th floor, breakfast QC was completed and lunch QC started at 8:13 am; 3rd floor lunch crockery signed off at 11:20 am, and 3rd floor dinner and breakfast crockery at 4:38 pm.",
+    "Return challans were posted for 6 of 7 loads (DC 10466, 10468, 10469, 10470, and DC 10474 covering L-06 and L-07). The return challan for L-02 was not posted.",
+    "Return challan DC 10473 (9:15 pm: 660 plates, 2,112 bowls, 17 crates) does not match a pickup on record.",
+    "Outbound challans were posted for L-05, L-06 and L-07 (DC 10508, 10509, 10510), and not posted for L-01 to L-04. All three outbound challans and return challan DC 10468 are dated 2-11-2026 on the form.",
+    "L-06 and L-07 have no pickup post with a crate photo; they are recorded from their outbound challans.",
+    "Thursday first-shift roster shared at 11:38 pm: 6 at Ananta, 6 at Opal."
+   ],
+   "escalations": [
+    {
+     "id": "INC-20261202-01",
+     "title": "Returned crates arriving at Ananta without white labels",
+     "by": "Raised by the Google Ananta team at 9:37 am. Owner: InfinityBox site lead.",
+     "chip": "Responded in 12 min · supervisor check at Opal assigned · white-label restock not recorded",
+     "kind": "warn",
+     "facts": [
+      [
+       "First flagged",
+       "9:37 am"
+      ],
+      [
+       "Raised",
+       "9:37 am"
+      ],
+      [
+       "Responded",
+       "9:49 am"
+      ],
+      [
+       "Response time",
+       "12 min"
+      ]
+     ],
+     "summary": [
+      [
+       "First response",
+       "12",
+       "min",
+       "Raised 9:37 am, answered 9:49 am"
+      ],
+      [
+       "Labels in use",
+       "Green",
+       "",
+       "White labels out of stock at Opal, per the Opal site team"
+      ]
+     ],
+     "steps": [
+      [
+       "09:37",
+       "Google Ananta team: crates are arriving without labels; asks for the team to be briefed",
+       "Raised"
+      ],
+      [
+       "09:40",
+       "Google Ananta team confirms the white label is the one expected",
+       "Clarified"
+      ],
+      [
+       "09:43",
+       "Opal site team: labels are applied at Opal and may have come off in transit",
+       "Information"
+      ],
+      [
+       "09:49",
+       "Opal site team: white labels are out of stock at Opal, so crates are going out with green labels; asks for white labels to be supplied at Opal",
+       "Information"
+      ],
+      [
+       "09:49",
+       "InfinityBox site lead: QC supervisor to visit Opal and check once lunch QC at Ananta is done",
+       "12 min after it was raised"
+      ],
+      [
+       "09:51",
+       "QC supervisor acknowledges",
+       "14 min after it was raised"
+      ],
+      [
+       "12:11",
+       "Crate photographed at Opal, taped shut with a green label",
+       "Record"
+      ],
+      [
+       "",
+       "White labels restocked at Opal and supervisor check outcome",
+       "Not recorded",
+       "open"
+      ]
+     ],
+     "actions": [
+      [
+       "Immediate action",
+       "QC supervisor assigned at 9:49 am to check crate labelling at Opal after lunch QC at Ananta."
+      ],
+      [
+       "Preventive action",
+       "Restocking of white labels at Opal is not recorded in the site records."
+      ],
+      [
+       "Root cause",
+       "White labels out of stock at Opal, per the Opal site team; crates were sent with green labels."
+      ]
+     ]
+    },
+    {
+     "id": "INC-20261202-02",
+     "title": "Medical fitness certificates requested for InfinityBox staff on site",
+     "by": "Raised by the Google Ananta team at 11:57 am. Owner: InfinityBox operations.",
+     "chip": "Responded in 12 min · medical certificates not yet confirmed",
+     "kind": "warn",
+     "facts": [
+      [
+       "First flagged",
+       "11:57 am"
+      ],
+      [
+       "Raised",
+       "11:57 am"
+      ],
+      [
+       "Responded",
+       "12:09 pm"
+      ],
+      [
+       "Response time",
+       "12 min"
+      ]
+     ],
+     "summary": [
+      [
+       "First response",
+       "12",
+       "min",
+       "Raised 11:57 am, answered 12:09 pm"
+      ],
+      [
+       "Police verification",
+       "3 Dec",
+       "",
+       "Certificates expected, per the InfinityBox response"
+      ]
+     ],
+     "steps": [
+      [
+       "11:57",
+       "Google Ananta team asks whether InfinityBox staff on site have had medical examinations and whether their medical fitness certificates have been received",
+       "Raised"
+      ],
+      [
+       "12:09",
+       "InfinityBox team: police verification acknowledgement submitted; certificates expected by 3 Dec",
+       "12 min after it was raised"
+      ],
+      [
+       "",
+       "Medical examination and fitness certificate status",
+       "Not recorded",
+       "open"
+      ]
+     ],
+     "actions": [
+      [
+       "Immediate action",
+       "Police verification acknowledgement submitted; certificates expected by 3 Dec."
+      ],
+      [
+       "Open item",
+       "Medical fitness certificates for on-site staff have not yet been confirmed in the site records."
       ]
      ]
     }
