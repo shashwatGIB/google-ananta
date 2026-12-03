@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-03T00:49:44+05:30",
+ "updated": "2026-12-04T00:49:08+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -1111,6 +1111,21 @@
        "Update, 02 Dec"
       ],
       [
+       "02 Dec 23:38",
+       "Thursday roster for Ananta and Opal shared in the group; InfinityBox team asks the Google Ananta team to send the entry-access email",
+       "Update, 02 Dec"
+      ],
+      [
+       "03 Dec 06:47",
+       "Google Ananta team confirms the entry-access email has been sent, valid to 31 Dec",
+       "Update, 03 Dec"
+      ],
+      [
+       "03 Dec 08:31",
+       "Google Ananta team asks that no new names be added to the roster",
+       "Update, 03 Dec"
+      ],
+      [
        "",
        "Root cause and preventive step",
        "Not recorded",
@@ -1124,7 +1139,7 @@
       ],
       [
        "Preventive action",
-       "Next-day roster shared with the Google Ananta team at 10:20 pm on 1 Dec, on request. The Google Ananta team issued entry access for the listed team up to 31 Dec (confirmed 5:26 am on 2 Dec)."
+       "Next-day roster shared with the Google Ananta team each night from 1 Dec, on request. The Google Ananta team issued entry access for the listed team up to 31 Dec (confirmed 5:26 am on 2 Dec and again 6:47 am on 3 Dec) and on 3 Dec asked that the roster keep to the listed names."
       ],
       [
        "Root cause",
@@ -1428,7 +1443,7 @@
      "id": "INC-20261202-02",
      "title": "Medical fitness certificates requested for InfinityBox staff on site",
      "by": "Raised by the Google Ananta team at 11:57 am. Owner: InfinityBox operations.",
-     "chip": "Responded in 12 min · medical certificates not yet confirmed",
+     "chip": "Responded in 12 min · certificates expected 3 Dec, not yet confirmed",
      "kind": "warn",
      "facts": [
       [
@@ -1475,7 +1490,7 @@
       ],
       [
        "",
-       "Medical examination and fitness certificate status",
+       "Medical examination and fitness certificate status (expected by 3 Dec; not posted in the site records by the end of 3 Dec)",
        "Not recorded",
        "open"
       ]
@@ -1492,6 +1507,195 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "closed": "11:29 pm",
+   "status": {
+    "kind": "warn",
+    "title": "4 soiled loads collected from Ananta, 10:41 am to 10:10 pm; 3 returned from Opal on matching challans, the last at 11:29 pm.",
+    "text": "The return challan for L-02 (1:53 pm) was not posted, and return challan DC 10478 (6:52 pm) does not match a pickup on record. 19 QC videos were posted from Opal and the Ananta 3rd and 6th floors."
+   },
+   "loads": [
+    {
+     "id": "L-01",
+     "meal": "Not stated",
+     "t": "10:41",
+     "p": 900,
+     "b": 1080,
+     "cr": 13,
+     "crate": "r1203_1041",
+     "back": "10475",
+     "bt": "12:51",
+     "dcb": "dcb1203_1251",
+     "note": "Plate, bowl and crate counts match on return (time written 12:48 pm). The return challan is dated 03-11-2026 on the form."
+    },
+    {
+     "id": "L-02",
+     "meal": "Not stated",
+     "t": "13:53",
+     "p": 570,
+     "b": 2364,
+     "cr": 15,
+     "crate": "r1203_1353",
+     "note": "No return challan with matching counts was posted for this load."
+    },
+    {
+     "id": "L-03",
+     "meal": "Not stated",
+     "t": "19:35",
+     "p": 840,
+     "b": 1350,
+     "cr": 19,
+     "out": "10515",
+     "dco": "dco1203_1935",
+     "back": "10479",
+     "bt": "21:45",
+     "dcb": "dcb1203_2145",
+     "note": "No pickup post with a crate photo for this load; it is recorded from its outbound challan (time written 7:35 pm, 14 crates of plates and 5 of bowls). Plate, bowl and crate counts match on return."
+    },
+    {
+     "id": "L-04",
+     "meal": "Not stated",
+     "t": "22:10",
+     "p": 560,
+     "b": 1440,
+     "cr": 11,
+     "crate": "cr1203_2210",
+     "out": "10516",
+     "dco": "dco1203_2210",
+     "back": "10480",
+     "bt": "23:29",
+     "dcb": "dcb1203_2329",
+     "note": "No pickup post from the Ananta dock for this load; it is recorded from its outbound challan (time written 10:06 pm), posted with a photo of the crates in the vehicle. Plate, bowl and crate counts match on return; the return challan time is written as 11:21 AM on the form."
+    }
+   ],
+   "qcTotal": 19,
+   "qc": [
+    {
+     "k": "qc1203_0841",
+     "t": "08:41",
+     "c": "3rd floor: bowls wiped and checked one by one for lunch",
+     "d": 20,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1203_0855",
+     "t": "08:55",
+     "c": "6th floor: remaining breakfast plates wiped and checked",
+     "d": 19,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1203_1117",
+     "t": "11:17",
+     "c": "6th floor: lunch plates checked front and back",
+     "d": 23,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1203_1140",
+     "t": "11:40",
+     "c": "Plates wiped and inspected one by one",
+     "d": 22,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "qc1203_1452",
+     "t": "14:52",
+     "c": "Green plates checked in crate before despatch",
+     "d": 10,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "qc1203_1610",
+     "t": "16:10",
+     "c": "Breakfast bowls checked in crate before despatch",
+     "d": 12,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "qc1203_1638",
+     "t": "16:38",
+     "c": "6th floor: breakfast bowls checked bowl by bowl",
+     "d": 28,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1203_1824",
+     "t": "18:24",
+     "c": "Lunch bowls checked and packed in crate",
+     "d": 15,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "qc1203_1837",
+     "t": "18:37",
+     "c": "Grey bowls checked in crate before despatch",
+     "d": 13,
+     "s": "QC video · Opal"
+    },
+    {
+     "k": "qc1203_2133",
+     "t": "21:33",
+     "c": "Lunch plates checked and packed in crate",
+     "d": 7,
+     "s": "QC video · Opal"
+    }
+   ],
+   "process": [
+    {
+     "k": "p1203_0957",
+     "t": "09:57",
+     "c": "Checked plates and bowls racked at the crockery pick-up point",
+     "s": "Ananta"
+    },
+    {
+     "k": "p1203_1250",
+     "t": "12:50",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1203_1449",
+     "t": "14:49",
+     "c": "3rd floor: dinner crockery checked and racked",
+     "s": "Ananta 3rd floor"
+    },
+    {
+     "k": "p1203_1449b",
+     "t": "14:49",
+     "c": "3rd floor: checked bowls in trays",
+     "s": "Ananta 3rd floor"
+    },
+    {
+     "k": "p1203_1707",
+     "t": "17:07",
+     "c": "3rd floor: breakfast and lunch crockery checked and racked",
+     "s": "Ananta 3rd floor"
+    },
+    {
+     "k": "p1203_1721",
+     "t": "17:21",
+     "c": "6th floor: breakfast bowls checked and racked",
+     "s": "Ananta 6th floor"
+    },
+    {
+     "k": "dcb1203_1852",
+     "t": "18:52",
+     "c": "Return challan DC 10478 (630 plates, 2,316 bowls, 19 crates)",
+     "s": "Return challan · not matched to a pickup on record"
+    }
+   ],
+   "notes": [
+    "Floor QC: 3rd floor lunch QC from 8:41 am and 6th floor breakfast QC at 8:55 am; 6th floor lunch plates signed off at 11:17 am; 3rd floor dinner crockery signed off at 2:50 pm; 6th floor breakfast crockery signed off at 4:36 pm; 3rd floor breakfast and lunch crockery signed off at 5:07 pm.",
+    "Return challans were posted for 3 of 4 loads (DC 10475, 10479, 10480). The return challan for L-02 was not posted.",
+    "Return challan DC 10478 (6:52 pm: 630 plates, 2,316 bowls, 19 crates) does not match a pickup on record.",
+    "Outbound challans were posted for L-03 and L-04 (DC 10515, 10516), and not posted for L-01 and L-02. Return challan DC 10475 is dated 03-11-2026 on the form.",
+    "L-03 and L-04 have no pickup post from the Ananta dock; they are recorded from their outbound challans.",
+    "Entry access for the listed InfinityBox team confirmed by the Google Ananta team up to 31 Dec (6:47 am)."
+   ],
+   "escalations": []
   }
  ]
 }
