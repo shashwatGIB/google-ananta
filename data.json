@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-05T00:47:32+05:30",
+ "updated": "2026-12-06T00:44:52+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -1887,6 +1887,39 @@
     "Outbound challans were posted for all 5 loads (DC 10517, 10518, 10520, 10521, 10522). DC 10522 is dated 4-11-2026 on the form.",
     "Return challans were posted for all 5 loads (DC 10481, 10482, 10484, and DC 10926 covering L-04 and L-05); plate, bowl and crate counts match on every return.",
     "Load meals were not stated in the pickup posts."
+   ],
+   "escalations": []
+  },
+  {
+   "date": "2026-12-05",
+   "closed": null,
+   "status": {
+    "kind": "info",
+    "title": "No loads collected. White lunch crockery QC-checked on the Ananta 6th floor before service.",
+    "text": "No pickups or return challans were posted for Saturday 5 December. On the 6th floor, lunch was switched to white crockery shortly before service, and the InfinityBox team re-ran QC on white plates and bowls (11:06 to 11:07 am)."
+   },
+   "loads": [],
+   "qcTotal": 2,
+   "qc": [
+    {
+     "k": "qc1205_1106",
+     "t": "11:06",
+     "c": "6th floor: white plates checked front and back in crate for lunch",
+     "d": 15,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1205_1107",
+     "t": "11:07",
+     "c": "6th floor: white bowls checked bowl by bowl, inside and base",
+     "d": 25,
+     "s": "QC video · Ananta"
+    }
+   ],
+   "process": [],
+   "notes": [
+    "Floor QC: 6th floor white bowls signed off at 11:07 am; white plates re-checked for lunch after the crockery colour for lunch was changed.",
+    "No pickups, outbound challans or return challans were posted for this day."
    ],
    "escalations": []
   }
