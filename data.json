@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-09T00:49:12+05:30",
+ "updated": "2026-12-10T00:47:18+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -2424,6 +2424,194 @@
     "Plate and crate counts match on every return challan; bowl counts match on all but L-05 (2,514 out, 2,214 back).",
     "Counts for L-03, L-04 and L-05 are taken from the outbound challans, as no separate count post was made for those loads.",
     "Load meals were not stated in the pickup posts."
+   ],
+   "escalations": []
+  },
+  {
+   "date": "2026-12-09",
+   "closed": "11:17 pm",
+   "status": {
+    "kind": "ok",
+    "title": "7 soiled loads collected from Ananta, 10:48 am to 9:27 pm; all 7 returned from Opal on challans, the last at 11:17 pm.",
+    "text": "Outbound and return challans are on record for every load, with plate and bowl counts matching throughout. L-06 and L-07 came back on one challan showing 20 crates against 21 sent, with 1 box noted under breakage; the 3 QC videos on record are from the Ananta 3rd and 6th floors, and no Opal QC videos were posted."
+   },
+   "loads": [
+    {
+     "id": "L-01",
+     "meal": "Not stated",
+     "t": "10:48",
+     "p": 810,
+     "b": 2160,
+     "cr": 15,
+     "crate": "r1209_1048",
+     "out": "10540",
+     "dco": "dco1209_1048",
+     "back": "10933",
+     "bt": "13:00",
+     "dcb": "dcb1209_1300",
+     "note": "Counts are taken from the outbound challan (time written 10:45 am). Plate, bowl and crate counts match on return (time written 12:59 pm)."
+    },
+    {
+     "id": "L-02",
+     "meal": "Not stated",
+     "t": "13:57",
+     "p": 630,
+     "b": 1704,
+     "cr": 17,
+     "crate": "r1209_1357",
+     "out": "10542",
+     "dco": "dco1209_1357",
+     "back": "10935",
+     "bt": "16:12",
+     "dcb": "dcb1209_1612",
+     "note": "Counts are taken from the outbound challan (time written 1:56 pm). Plate, bowl and crate counts match on return (time written 4:14 pm). The return challan is dated 08-12-2026 in error; it was posted on 9 December."
+    },
+    {
+     "id": "L-03",
+     "meal": "Not stated",
+     "t": "16:48",
+     "p": 420,
+     "b": 3594,
+     "cr": 18,
+     "crate": "r1209_1648",
+     "out": "10544",
+     "dco": "dco1209_1648",
+     "back": "10937",
+     "bt": "19:39",
+     "dcb": "dcb1209_1939",
+     "note": "Counts are taken from the outbound challan; no time is written on it. Plate, bowl and crate counts match on return (time written 6:35 pm)."
+    },
+    {
+     "id": "L-04",
+     "meal": "Not stated",
+     "t": "17:20",
+     "p": 770,
+     "b": 1274,
+     "cr": 18,
+     "crate": "r1209_1720",
+     "out": "10545",
+     "dco": "dco1209_1720",
+     "back": "10939",
+     "bt": "21:00",
+     "dcb": "dcb1209_2100",
+     "note": "Counts are taken from the outbound challan (time written 5:16 pm). Plate, bowl and crate counts match on return (time written 8:35 pm)."
+    },
+    {
+     "id": "L-05",
+     "meal": "Not stated",
+     "t": "17:29",
+     "p": 660,
+     "b": 2430,
+     "cr": 19,
+     "crate": "r1209_1729",
+     "out": "10546",
+     "dco": "dco1209_1729",
+     "back": "10938",
+     "bt": "19:39",
+     "dcb": "dcb1209_1939b",
+     "note": "Counts are taken from the outbound challan (time written 5:27 pm). Plate, bowl and crate counts match on return (time written 7:25 pm)."
+    },
+    {
+     "id": "L-06",
+     "meal": "Not stated",
+     "t": "19:03",
+     "crt": "19:01",
+     "p": 420,
+     "b": 720,
+     "cr": 9,
+     "crate": "r1209_1901",
+     "out": "10547",
+     "dco": "dco1209_1903",
+     "back": "10941",
+     "bt": "23:17",
+     "dcb": "dcb1209_2317",
+     "backLabel": "L-06 + L-07",
+     "tag": "Returned · crate count differs",
+     "note": "Outbound challan time written 7:00 pm. Returned together with L-07 on one challan (time written 11:16): 1,060 plates and 2,335 bowls, equal to L-06 and L-07 combined; the challan shows 20 crates against 21 sent and notes 1 box under breakage."
+    },
+    {
+     "id": "L-07",
+     "meal": "Dinner",
+     "t": "21:27",
+     "crt": "21:23",
+     "p": 640,
+     "b": 1615,
+     "cr": 12,
+     "crate": "r1209_2123",
+     "out": "10548",
+     "dco": "dco1209_2127",
+     "back": "10941",
+     "bt": "23:17",
+     "dcb": "dcb1209_2317",
+     "backLabel": "L-06 + L-07",
+     "tag": "Returned · crate count differs",
+     "note": "Outbound challan time written 9:20 pm. Returned together with L-06 on DC 10941; combined plate and bowl counts match, crates read 20 against 21 sent."
+    }
+   ],
+   "qcTotal": 3,
+   "qc": [
+    {
+     "k": "qc1209_0833",
+     "t": "08:33",
+     "c": "Walk-through of checked crockery at the pick-up point",
+     "d": 5,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1209_1108",
+     "t": "11:08",
+     "c": "3rd floor: plates wiped and checked front and back before service",
+     "d": 18,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1209_1609",
+     "t": "16:09",
+     "c": "6th floor: breakfast white plates checked front and back on the rack",
+     "d": 21,
+     "s": "QC video · Ananta"
+    }
+   ],
+   "process": [
+    {
+     "k": "p1209_0809",
+     "t": "08:09",
+     "c": "Checked plates and bowls racked at the buffet crockery pick-up point",
+     "s": "Ananta"
+    },
+    {
+     "k": "p1209_0829",
+     "t": "08:29",
+     "c": "Checked plates and bowls on racks by type",
+     "s": "Ananta"
+    },
+    {
+     "k": "p1209_1259",
+     "t": "12:59",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1209_1612",
+     "t": "16:12",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1209_1616",
+     "t": "16:16",
+     "c": "Clean white plates stocked on racks",
+     "s": "Ananta"
+    }
+   ],
+   "notes": [
+    "Floor QC: 3rd floor plates in process at 11:08 am; 6th floor lunch plates signed off at 11:09 am with bowls in process; 6th floor breakfast white plates signed off at 4:09 pm with bowls pending at that time.",
+    "Outbound challans were posted for all 7 loads (DC 10540, 10542 and 10544 to 10548).",
+    "Return challans were posted for all 7 loads on 6 challans (DC 10933, 10935, 10937, 10938, 10939 and 10941); L-06 and L-07 came back together on DC 10941.",
+    "Plate, bowl and crate counts match on every return challan except DC 10941, which shows 20 crates against 21 sent on L-06 and L-07 and notes 1 box under breakage.",
+    "Return challan DC 10935 is dated 08-12-2026 in error; it was posted on 9 December.",
+    "No QC videos from Opal were posted for this day.",
+    "Pickup counts for L-01 to L-05 are taken from the outbound challans; meals were stated only for L-07 (Dinner)."
    ],
    "escalations": []
   }
