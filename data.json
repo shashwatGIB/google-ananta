@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-13T00:44:29+05:30",
+ "updated": "2026-12-14T00:45:14+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -2927,6 +2927,79 @@
    "qcTotal": 0,
    "qc": [],
    "process": [],
+   "escalations": []
+  },
+  {
+   "date": "2026-12-13",
+   "closed": null,
+   "status": {
+    "kind": "info",
+    "title": "No loads collected. Ananta 6th and 3rd floors QC-checked for Monday breakfast (8:16 pm and 9:49 pm).",
+    "text": "No pickups, outbound or return challans were posted for Sunday 13 December. In the evening the InfinityBox team checked the breakfast crockery on both Ananta floors and posted 4 QC videos; no QC videos from Opal were posted."
+   },
+   "loads": [],
+   "qcTotal": 4,
+   "qc": [
+    {
+     "k": "qc1213_2016",
+     "t": "20:16",
+     "c": "6th floor: breakfast bowls checked one by one in trays",
+     "d": 21,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1213_2016b",
+     "t": "20:16",
+     "c": "6th floor: breakfast plates checked front and back on the rack",
+     "d": 36,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1213_2149",
+     "t": "21:49",
+     "c": "3rd floor: breakfast plates checked front and back on the rack",
+     "d": 23,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1213_2149b",
+     "t": "21:49",
+     "c": "3rd floor: plates and platters checked on the rack",
+     "d": 25,
+     "s": "QC video · Ananta"
+    }
+   ],
+   "process": [
+    {
+     "k": "p1213_2016",
+     "t": "20:16",
+     "c": "6th floor: checked bowls in trays, ready for breakfast",
+     "s": "Ananta"
+    },
+    {
+     "k": "p1213_2016b",
+     "t": "20:16",
+     "c": "6th floor: checked plates and bowls stocked on racks",
+     "s": "Ananta"
+    },
+    {
+     "k": "p1213_2149",
+     "t": "21:49",
+     "c": "3rd floor: checked plates stocked on racks",
+     "s": "Ananta"
+    },
+    {
+     "k": "p1213_2149b",
+     "t": "21:49",
+     "c": "3rd floor: checked bowls in crate",
+     "s": "Ananta"
+    }
+   ],
+   "notes": [
+    "Floor QC: 6th floor reported QC done for Monday breakfast at 8:16 pm; 3rd floor reported QC done for Monday breakfast at 9:49 pm.",
+    "No pickups, outbound challans or return challans were posted for this day.",
+    "No QC videos from Opal were posted for this day."
+   ],
    "escalations": []
   }
  ]
