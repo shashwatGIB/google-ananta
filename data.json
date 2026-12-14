@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-14T00:45:14+05:30",
+ "updated": "2026-12-15T00:47:43+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -1347,8 +1347,8 @@
      "id": "INC-20261202-01",
      "title": "Returned crates arriving at Ananta without white labels",
      "by": "Raised by the Google Ananta team at 9:37 am. Owner: InfinityBox site lead.",
-     "chip": "Responded in 12 min · supervisor check at Opal assigned · white-label restock not recorded",
-     "kind": "warn",
+     "chip": "Responded in 12 min · restock confirmed 14 Dec after a repeat shortage",
+     "kind": "ok",
      "facts": [
       [
        "First flagged",
@@ -1418,8 +1418,13 @@
        "Record"
       ],
       [
+       "14 Dec 21:48",
+       "White tape and green stickers ran out at Opal again; restocked at Opal the same day after a further query from the Google Ananta team (see INC-20261214-01)",
+       "Update, 14 Dec"
+      ],
+      [
        "",
-       "White labels restocked at Opal and supervisor check outcome",
+       "Supervisor check outcome at Opal on 2 Dec",
        "Not recorded",
        "open"
       ]
@@ -1431,7 +1436,7 @@
       ],
       [
        "Preventive action",
-       "Restocking of white labels at Opal is not recorded in the site records."
+       "White tape and green stickers confirmed restocked at Opal on 14 Dec at 9:48 pm; low stock to be flagged a day in advance (see INC-20261214-01)."
       ],
       [
        "Root cause",
@@ -3001,6 +3006,271 @@
     "No QC videos from Opal were posted for this day."
    ],
    "escalations": []
+  },
+  {
+   "date": "2026-12-14",
+   "closed": "11:26 pm",
+   "status": {
+    "kind": "ok",
+    "title": "5 soiled loads collected from Ananta, 12:55 pm to 9:25 pm; all 5 returned from Opal on challans, the last at 11:26 pm.",
+    "text": "Plate and bowl counts match on every return challan. A crate-label supply gap at Opal, raised by the Google Ananta team at 2:01 pm, was answered in 1 minute and restocked by 9:48 pm; 2 QC videos were posted from the Ananta floors and none from Opal."
+   },
+   "loads": [
+    {
+     "id": "L-01",
+     "meal": "Not stated",
+     "t": "12:55",
+     "p": 1080,
+     "b": 2520,
+     "cr": 19,
+     "crate": "r1214_1255",
+     "out": "10561",
+     "dco": "dco1214_1255",
+     "back": "10498",
+     "bt": "13:23",
+     "dcb": "dcb1214_1323",
+     "note": "Counts are taken from the outbound challan (time written 11:29 am). Plate, bowl and crate counts match on return (time written 1:25 pm)."
+    },
+    {
+     "id": "L-02",
+     "meal": "Not stated",
+     "t": "14:48",
+     "p": 690,
+     "b": 1956,
+     "cr": 18,
+     "crate": "r1214_1448",
+     "out": "10562",
+     "dco": "dco1214_1448",
+     "back": "10954",
+     "bt": "16:20",
+     "dcb": "dcb1214_1620",
+     "note": "Counts are taken from the outbound challan (time written 2:46 pm). Plate, bowl and crate counts match on return (time written 4:20 pm)."
+    },
+    {
+     "id": "L-03",
+     "meal": "Not stated",
+     "t": "16:16",
+     "p": 800,
+     "b": 1326,
+     "cr": 23,
+     "crate": "r1214_1616",
+     "out": "10563",
+     "dco": "dco1214_1616",
+     "back": "10955",
+     "bt": "17:29",
+     "dcb": "dcb1214_1729",
+     "note": "Counts are taken from the outbound challan (time written 4:00 pm), which lists 23 crates including 5 empty. Plate and bowl counts match on return (time written 5:30 pm), with 21 crates."
+    },
+    {
+     "id": "L-04",
+     "meal": "Not stated",
+     "t": "17:13",
+     "p": 390,
+     "b": 3312,
+     "cr": 18,
+     "crate": "r1214_1713",
+     "out": "10564",
+     "dco": "dco1214_1713",
+     "back": "10956",
+     "bt": "19:34",
+     "dcb": "dcb1214_1934",
+     "note": "Counts are taken from the outbound challan, whose time is only partly written. Plate and bowl counts match on return (time written 7:30 pm), with 19 crates."
+    },
+    {
+     "id": "L-05",
+     "meal": "Dinner",
+     "t": "21:25",
+     "p": 720,
+     "b": 2010,
+     "cr": 15,
+     "crate": "r1214_2125",
+     "out": "10566",
+     "dco": "dco1214_2128",
+     "back": "10958",
+     "bt": "23:26",
+     "dcb": "dcb1214_2326",
+     "note": "Counts are taken from the outbound challan (time written 9:10 pm, posted 9:28 pm). Plate, bowl and crate counts match on return (time written 11:22 pm)."
+    }
+   ],
+   "qcTotal": 2,
+   "qc": [
+    {
+     "k": "qc1214_1221",
+     "t": "12:21",
+     "c": "3rd floor: plates checked front and back and wiped on the rack",
+     "d": 22,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1214_1603",
+     "t": "16:03",
+     "c": "6th floor: breakfast plates checked front and back on the rack",
+     "d": 29,
+     "s": "QC video · Ananta"
+    }
+   ],
+   "process": [
+    {
+     "k": "p1214_1221",
+     "t": "12:21",
+     "c": "3rd floor: checked bowls in trays, ready for lunch",
+     "s": "Ananta"
+    },
+    {
+     "k": "p1214_1323",
+     "t": "13:23",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1214_1603",
+     "t": "16:03",
+     "c": "6th floor: checked plates on racks at the buffet crockery pick-up point",
+     "s": "Ananta"
+    },
+    {
+     "k": "p1214_1620",
+     "t": "16:20",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1214_1729",
+     "t": "17:29",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1214_1934",
+     "t": "19:34",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1214_2148",
+     "t": "21:48",
+     "c": "White tape and green stickers for crate labels, received at Opal",
+     "s": "Crate labels"
+    },
+    {
+     "k": "dcb1214_2150",
+     "t": "21:50",
+     "c": "Return challan DC 10957 (360 plates, 420 bowls, 9 crates)",
+     "s": "Return challan · not matched to a pickup on record"
+    }
+   ],
+   "notes": [
+    "Floor QC: 3rd floor reported QC done for lunch at 12:21 pm; 6th floor reported plate QC done for Tuesday breakfast at 4:03 pm.",
+    "Outbound challans were posted for all 5 loads (DC 10561 to 10564 and DC 10566). Outbound challan DC 10565 was not posted.",
+    "Return challans were posted for all 5 loads (DC 10498, 10954 to 10956 and 10958); plate and bowl counts match on every one.",
+    "Crate counts differ on two loads: L-03 went out with 23 crates (including 5 empty) and came back with 21; L-04 went out with 18 and came back with 19.",
+    "Return challan DC 10957 (time written 9:48 pm, posted 9:50 pm) shows 360 plates, 420 bowls and 9 crates; no pickup or outbound challan with these counts was posted for the day.",
+    "No QC videos from Opal were posted for this day.",
+    "Pickup counts are taken from the outbound challans; the meal was stated only for L-05 (Dinner)."
+   ],
+   "escalations": [
+    {
+     "id": "INC-20261214-01",
+     "title": "Crate-label tape and stickers out of stock at Opal; crates returning unlabelled",
+     "by": "Raised by the Google Ananta team at 2:01 pm. Owner: InfinityBox QC supervisor.",
+     "chip": "Responded in 1 min · restocked at Opal 9:48 pm · labelled returns not yet confirmed",
+     "kind": "ok",
+     "facts": [
+      [
+       "First flagged",
+       "2:01 pm"
+      ],
+      [
+       "Raised",
+       "2:01 pm"
+      ],
+      [
+       "Responded",
+       "2:02 pm"
+      ],
+      [
+       "Response time",
+       "1 min"
+      ]
+     ],
+     "summary": [
+      [
+       "First response",
+       "1",
+       "min",
+       "Raised 2:01 pm, answered 2:02 pm"
+      ],
+      [
+       "Restocked at Opal",
+       "7h 47m",
+       "",
+       "Tape and stickers confirmed received at Opal at 9:48 pm"
+      ]
+     ],
+     "steps": [
+      [
+       "14:01",
+       "Google Ananta team: no white tape or green stickers at Opal, and crates are being sent without labels",
+       "Raised"
+      ],
+      [
+       "14:02",
+       "InfinityBox site lead asks the QC supervisor to brief the team and fix this at the earliest, and the Opal site team to brief the team at Opal",
+       "1 min after it was raised"
+      ],
+      [
+       "14:14",
+       "QC supervisor acknowledges",
+       "13 min after it was raised"
+      ],
+      [
+       "16:32",
+       "Google Ananta team asks whether the supplies have arrived; not yet received at that point",
+       "Follow-up"
+      ],
+      [
+       "17:37",
+       "QC supervisor: tape and stickers arranged and due at Opal by end of day; asks to be told a day before stock runs out",
+       "Action"
+      ],
+      [
+       "18:12",
+       "Google Ananta team asks that the Opal supervisor flag low stock a day in advance",
+       "Request"
+      ],
+      [
+       "18:17",
+       "QC supervisor: Opal team to be briefed again, with low stock to be flagged a day ahead",
+       "Action"
+      ],
+      [
+       "21:48",
+       "Opal site team confirms tape and stickers received at Opal, with photo",
+       "Restocked"
+      ],
+      [
+       "",
+       "Labelled crates on the next returns to Ananta",
+       "Not recorded",
+       "open"
+      ]
+     ],
+     "actions": [
+      [
+       "Immediate action",
+       "Tape and stickers arranged during the afternoon and confirmed received at Opal at 9:48 pm."
+      ],
+      [
+       "Preventive action",
+       "Opal team to be briefed again and to flag low stock of tape and stickers a day in advance (QC supervisor, 6:17 pm)."
+      ],
+      [
+       "Root cause",
+       "The previous stock of tape ran out at Opal on Friday 11 Dec and the restock request reached the QC supervisor on the evening of 13 Dec, per the QC supervisor."
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
