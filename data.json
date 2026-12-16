@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-16T00:48:45+05:30",
+ "updated": "2026-12-17T00:48:08+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -3464,6 +3464,275 @@
     "Pickup counts are taken from the outbound challans; the meal was not stated for any load."
    ],
    "escalations": []
+  },
+  {
+   "date": "2026-12-16",
+   "closed": "10:38 pm",
+   "status": {
+    "kind": "warn",
+    "title": "6 soiled loads collected from Ananta, 2:05 pm to 9:23 pm; all 6 returned from Opal on challans, the last at 10:38 pm.",
+    "text": "Plate, bowl and crate counts match on every return. The Google Ananta team asked at 1:17 pm for the onboarding documents of the InfinityBox team working in the Opal dishwash area; the first reply came at 7:26 pm and receipt of the documents is not yet recorded. 2 QC videos were posted from the Ananta floors and none from Opal."
+   },
+   "loads": [
+    {
+     "id": "L-01",
+     "meal": "Not stated",
+     "t": "14:05",
+     "p": 810,
+     "b": 1644,
+     "cr": 18,
+     "crate": "r1216_1405",
+     "out": "10576",
+     "dco": "dco1216_1405",
+     "back": "10966",
+     "bt": "16:14",
+     "dcb": "dcb1216_1614",
+     "note": "Counts are taken from the outbound challan (time written 2:02 pm). Plate, bowl and crate counts match on return (time written 4:15 pm)."
+    },
+    {
+     "id": "L-02",
+     "meal": "Not stated",
+     "t": "15:20",
+     "p": 720,
+     "b": 1494,
+     "cr": 18,
+     "crate": "r1216_1520",
+     "out": "10577",
+     "dco": "dco1216_1523",
+     "back": "10968",
+     "bt": "17:22",
+     "dcb": "dcb1216_1722",
+     "note": "Counts are taken from the outbound challan (time written 3:30 pm, posted 3:23 pm). Plate, bowl and crate counts match on return (time written 5:21 pm)."
+    },
+    {
+     "id": "L-03",
+     "meal": "Not stated",
+     "t": "16:55",
+     "p": 600,
+     "b": 1800,
+     "cr": 18,
+     "crate": "r1216_1655",
+     "out": "10578",
+     "dco": "dco1216_1659",
+     "back": "10969",
+     "bt": "18:35",
+     "dcb": "dcb1216_1835",
+     "note": "Counts are taken from the outbound challan (time written 5:05 pm, posted 4:59 pm). Plate, bowl and crate counts match on return (time written 6:35 pm)."
+    },
+    {
+     "id": "L-04",
+     "meal": "Not stated",
+     "t": "17:16",
+     "p": 600,
+     "b": 2364,
+     "cr": 18,
+     "crate": "r1216_1716",
+     "out": "10579",
+     "dco": "dco1216_1718",
+     "back": "10970",
+     "bt": "19:48",
+     "dcb": "dcb1216_1948",
+     "note": "Counts are taken from the outbound challan (time written 5:30 pm, posted 5:18 pm). Plate, bowl and crate counts match on return (time written 7:48 pm)."
+    },
+    {
+     "id": "L-05",
+     "meal": "Not stated",
+     "t": "19:17",
+     "p": 240,
+     "b": 1332,
+     "cr": 8,
+     "crate": "r1216_1917",
+     "out": "10580",
+     "dco": "dco1216_1917",
+     "back": "10971",
+     "bt": "21:39",
+     "dcb": "dcb1216_2139",
+     "note": "Counts are taken from the outbound challan (time written 7:25 pm). Plate, bowl and crate counts match on return (time written 9:40 pm)."
+    },
+    {
+     "id": "L-06",
+     "meal": "Not stated",
+     "t": "21:23",
+     "p": 540,
+     "b": 1440,
+     "cr": 10,
+     "crate": "r1216_2123",
+     "out": "10581",
+     "dco": "dco1216_2123",
+     "back": "10973",
+     "bt": "22:38",
+     "dcb": "dcb1216_2238",
+     "note": "Counts are taken from the outbound challan (time written 9:20). Plate, bowl and crate counts match on return (time written 10:38 pm)."
+    }
+   ],
+   "qcTotal": 2,
+   "qc": [
+    {
+     "k": "qc1216_1649",
+     "t": "16:49",
+     "c": "Bowls checked one by one in trays on the floor",
+     "d": 31,
+     "s": "QC video · Ananta"
+    },
+    {
+     "k": "qc1216_1649b",
+     "t": "16:49",
+     "c": "Plates checked front and back and wiped on the rack",
+     "d": 19,
+     "s": "QC video · Ananta"
+    }
+   ],
+   "process": [
+    {
+     "k": "p1216_1223",
+     "t": "12:23",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "dcb1216_1222",
+     "t": "12:22",
+     "c": "Return challan DC 10964 (90 plates, 1,800 bowls, 15 crates; date written 15/12/26)",
+     "s": "Return challan · not matched to a pickup on record"
+    },
+    {
+     "k": "dcb1216_1354",
+     "t": "13:54",
+     "c": "Return challan DC 10965 (510 plates, 1,440 bowls, 10 crates)",
+     "s": "Return challan · not matched to a pickup on record"
+    },
+    {
+     "k": "p1216_1355",
+     "t": "13:55",
+     "c": "Taped crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1216_1615",
+     "t": "16:15",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1216_1649",
+     "t": "16:49",
+     "c": "Checked plates stacked on racks",
+     "s": "Ananta"
+    },
+    {
+     "k": "p1216_1649b",
+     "t": "16:49",
+     "c": "Checked bowls in trays",
+     "s": "Ananta"
+    },
+    {
+     "k": "p1216_1723",
+     "t": "17:23",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1216_1838",
+     "t": "18:38",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1216_1950",
+     "t": "19:50",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1216_2139",
+     "t": "21:39",
+     "c": "Checked crates loaded for return to Ananta",
+     "s": "Opal"
+    }
+   ],
+   "notes": [
+    "Floor QC: reported done at 4:49 pm for dinner on the 3rd floor and for Thursday breakfast on both the 3rd and 6th floors.",
+    "Outbound challans were posted for all 6 loads (DC 10576 to 10581). No outbound challans numbered DC 10574 or 10575 were posted.",
+    "Return challans were posted for all 6 loads (DC 10966, 10968 to 10971 and 10973); plate, bowl and crate counts match on every one. No return challan numbered DC 10972 was posted.",
+    "Two further return challans were posted with no pickup or outbound challan on record for the day: DC 10964 (time written 12:25; 90 plates as written, 1,800 bowls, 15 crates; date written 15/12/26) and DC 10965 (time written 1:54 pm; 510 plates, 1,440 bowls, 10 crates).",
+    "Return crates photographed on 16 December show white tape on the lids.",
+    "No QC videos from Opal were posted for this day.",
+    "Pickup counts are taken from the outbound challans; the meal was not stated for any load."
+   ],
+   "escalations": [
+    {
+     "id": "INC-20261216-01",
+     "title": "Onboarding documents requested for the InfinityBox team working in the Opal dishwash area",
+     "by": "Raised by the Google Ananta team at 1:17 pm. Owner: InfinityBox site lead.",
+     "chip": "First reply after 6 h 9 min · documents due by email 16 Dec night · closure not recorded",
+     "kind": "warn",
+     "facts": [
+      [
+       "First flagged",
+       "1:17 pm"
+      ],
+      [
+       "Raised",
+       "1:17 pm"
+      ],
+      [
+       "Responded",
+       "7:26 pm"
+      ],
+      [
+       "Response time",
+       "6 h 9 min"
+      ]
+     ],
+     "summary": [
+      [
+       "First response",
+       "369",
+       "min",
+       "Raised 1:17 pm; first InfinityBox reply in the group at 7:26 pm, after a follow-up at 7:20 pm"
+      ],
+      [
+       "Documents due",
+       "16 Dec",
+       "",
+       "By email the same night; hard copy on 17 Dec if required"
+      ]
+     ],
+     "steps": [
+      [
+       "13:17",
+       "Google Ananta team asks for the onboarding document status of the InfinityBox team, noting that site security has raised a concern about entry to the Opal dishwash area",
+       "Raised"
+      ],
+      [
+       "19:20",
+       "Google Ananta team: no update received yet",
+       "Follow-up"
+      ],
+      [
+       "19:26",
+       "InfinityBox site lead: documents to be received shortly, emailed the same night, with a hard copy on 17 Dec if required",
+       "6 h 9 min after it was raised"
+      ],
+      [
+       "",
+       "Documents received by the Google Ananta team",
+       "Not yet recorded",
+       "open"
+      ]
+     ],
+     "actions": [
+      [
+       "Immediate action",
+       "Onboarding documents being collected, to be emailed on the night of 16 Dec, with a hard copy submitted on 17 Dec if required (InfinityBox site lead, 7:26 pm)."
+      ],
+      [
+       "Status",
+       "Receipt of the documents and confirmation of access to the Opal dishwash area are not yet recorded."
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
