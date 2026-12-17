@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-17T00:48:08+05:30",
+ "updated": "2026-12-18T00:55:00+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -3664,7 +3664,7 @@
      "id": "INC-20261216-01",
      "title": "Onboarding documents requested for the InfinityBox team working in the Opal dishwash area",
      "by": "Raised by the Google Ananta team at 1:17 pm. Owner: InfinityBox site lead.",
-     "chip": "First reply after 6 h 9 min · documents due by email 16 Dec night · closure not recorded",
+     "chip": "First reply after 6 h 9 min · documents to be shared together on 18 Dec · closure not recorded",
      "kind": "warn",
      "facts": [
       [
@@ -3693,9 +3693,9 @@
       ],
       [
        "Documents due",
-       "16 Dec",
+       "18 Dec",
        "",
-       "By email the same night; hard copy on 17 Dec if required"
+       "Agreed on 17 Dec: all documents to be shared together once medical fitness reports arrive"
       ]
      ],
      "steps": [
@@ -3715,9 +3715,19 @@
        "6 h 9 min after it was raised"
       ],
       [
+       "17 Dec 13:30",
+       "InfinityBox site lead: some background verification reports received; medical fitness reports expected on 18 Dec. Proposes sharing all documents together once received",
+       "Update, 17 Dec"
+      ],
+      [
+       "17 Dec 13:40",
+       "Google Ananta team agrees: share on 18 Dec once all documents are received",
+       "Update, 17 Dec"
+      ],
+      [
        "",
-       "Documents received by the Google Ananta team",
-       "Not yet recorded",
+       "All onboarding documents shared with the Google Ananta team",
+       "Due 18 Dec · not yet recorded",
        "open"
       ]
      ],
@@ -3727,12 +3737,184 @@
        "Onboarding documents being collected, to be emailed on the night of 16 Dec, with a hard copy submitted on 17 Dec if required (InfinityBox site lead, 7:26 pm)."
       ],
       [
+       "Update, 17 Dec",
+       "Some background verification reports received; medical fitness reports expected on 18 Dec. The Google Ananta team agreed at 1:40 pm that all documents be shared together on 18 Dec."
+      ],
+      [
        "Status",
        "Receipt of the documents and confirmation of access to the Opal dishwash area are not yet recorded."
       ]
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "closed": null,
+   "status": {
+    "kind": "warn",
+    "title": "8 soiled loads collected from Ananta, 11:05 am to 9:22 pm; 5 returned from Opal on challans by 7:08 pm, 3 return challans awaiting upload.",
+    "text": "Bowl and crate counts match on all 5 returns; plates match on 4, with L-03's return challan written as 960 plates against 900 sent. Return challans for L-06 to L-08 were not posted by the time of this update, and no QC videos were posted from the Ananta floors or from Opal."
+   },
+   "loads": [
+    {
+     "id": "L-01",
+     "meal": "Not stated",
+     "t": "11:05",
+     "p": 1080,
+     "b": 2520,
+     "cr": 19,
+     "crate": "r1217_1105",
+     "out": "10582",
+     "dco": "dco1217_1105",
+     "back": "10974",
+     "bt": "12:41",
+     "dcb": "dcb1217_1241",
+     "note": "Counts are taken from the outbound challan (time written 10:55 am). Plate and bowl counts match on return (time written 12:39 pm), with 18 crates against 19 sent."
+    },
+    {
+     "id": "L-02",
+     "meal": "Not stated",
+     "t": "14:26",
+     "p": 690,
+     "b": 1704,
+     "cr": null,
+     "crate": "r1217_1426",
+     "out": "10583",
+     "dco": "dco1217_1426",
+     "back": "10975",
+     "bt": "15:46",
+     "dcb": "dcb1217_1546",
+     "note": "Counts are taken from the outbound challan (time written 2:17); no crate count is written on it. Plate and bowl counts match on return (time written 3:45 pm), with 18 crates."
+    },
+    {
+     "id": "L-03",
+     "meal": "Not stated",
+     "t": "14:27",
+     "p": 900,
+     "b": 1710,
+     "cr": 18,
+     "crate": "r1217_1427",
+     "out": "10584",
+     "dco": "dco1217_1427",
+     "back": "10977",
+     "bt": "16:41",
+     "dcb": "dcb1217_1641",
+     "note": "Counts are taken from the outbound challan (time written 2:30). Bowl and crate counts match on return (time written 4:40 pm); the return challan shows 960 plates against 900 sent and carries the date 16/12/26."
+    },
+    {
+     "id": "L-04",
+     "meal": "Not stated",
+     "t": "16:27",
+     "p": 660,
+     "b": 1728,
+     "cr": 18,
+     "crate": "r1217_1627",
+     "out": "10585",
+     "dco": "dco1217_1627",
+     "back": "10978",
+     "bt": "17:46",
+     "dcb": "dcb1217_1746",
+     "note": "Counts are taken from the outbound challan (time written 4:22). Plate, bowl and crate counts match on return (time written 5:45 pm); the return challan carries the date 16/12/26."
+    },
+    {
+     "id": "L-05",
+     "meal": "Not stated",
+     "t": "17:12",
+     "p": 240,
+     "b": 2832,
+     "cr": 15,
+     "crate": "r1217_1712",
+     "out": "10586",
+     "dco": "dco1217_1712",
+     "back": "10979",
+     "bt": "19:08",
+     "dcb": "dcb1217_1908",
+     "note": "Counts are taken from the outbound challan (time written 5:08 pm). Plate, bowl and crate counts match on return (time written 7:07 pm)."
+    },
+    {
+     "id": "L-06",
+     "meal": "Not stated",
+     "t": "18:37",
+     "p": 1350,
+     "b": 1080,
+     "cr": 18,
+     "crate": "r1217_1837",
+     "out": "10587",
+     "dco": "dco1217_1841",
+     "note": "Counts are taken from the outbound challan (time written 7:00 pm, posted 6:41 pm). Return challan not posted by the time of this update."
+    },
+    {
+     "id": "L-07",
+     "meal": "Not stated",
+     "t": "19:30",
+     "p": 270,
+     "b": 360,
+     "cr": 4,
+     "crate": "r1217_1931",
+     "crt": "19:31",
+     "out": "10588",
+     "dco": "dco1217_1930",
+     "note": "Counts are taken from the outbound challan (time written 7:21). Return challan not posted by the time of this update."
+    },
+    {
+     "id": "L-08",
+     "meal": "Not stated",
+     "t": "21:22",
+     "p": 630,
+     "b": 2010,
+     "cr": 13,
+     "crate": "r1217_2122",
+     "out": "10589",
+     "dco": "dco1217_2122",
+     "note": "Counts are taken from the outbound challan (time written 9:23), which carries the date 14-12-2026. Return challan not posted by the time of this update."
+    }
+   ],
+   "qcTotal": 0,
+   "qc": [],
+   "process": [
+    {
+     "k": "p1217_1241",
+     "t": "12:41",
+     "c": "Crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1217_1546",
+     "t": "15:46",
+     "c": "Crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1217_1642",
+     "t": "16:42",
+     "c": "Crates loaded for return to Ananta",
+     "s": "Opal"
+    },
+    {
+     "k": "p1217_1910",
+     "t": "19:10",
+     "c": "Plates stacked on racks, bowls in trays below",
+     "s": "Crockery stock"
+    },
+    {
+     "k": "p1217_1911",
+     "t": "19:11",
+     "c": "White and black plates stacked on racks",
+     "s": "Crockery stock"
+    }
+   ],
+   "notes": [
+    "Outbound challans were posted for all 8 loads (DC 10582 to 10589).",
+    "Return challans were posted for L-01 to L-05 (DC 10974, 10975 and 10977 to 10979); bowl counts match on all five and plate counts on four. No return challan numbered DC 10976 was posted.",
+    "L-03's return challan DC 10977 shows 960 plates against 900 on outbound challan DC 10584; bowls (1,710) and crates (18) match.",
+    "L-01 went out with 19 crates and came back with 18; L-02's outbound challan carries no crate count.",
+    "Return challans DC 10977 and 10978 carry the date 16/12/26 and outbound challan DC 10589 carries 14-12-2026; all were posted on 17 December.",
+    "Return challans for L-06, L-07 and L-08 (DC 10587 to 10589) were not posted by the time of this update.",
+    "No QC videos from the Ananta floors or from Opal were posted for this day.",
+    "Pickup counts are taken from the outbound challans; the meal was not stated for any load."
+   ],
+   "escalations": []
   }
  ]
 }
