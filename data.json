@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-20T00:44:21+05:30",
+ "updated": "2026-12-21T00:44:29+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -4100,6 +4100,20 @@
     "kind": "info",
     "title": "No loads logged.",
     "text": "No pickups, returns or QC checks were recorded in the site records for Saturday 19 December."
+   },
+   "loads": [],
+   "qcTotal": 0,
+   "qc": [],
+   "process": [],
+   "escalations": []
+  },
+  {
+   "date": "2026-12-20",
+   "closed": null,
+   "status": {
+    "kind": "info",
+    "title": "No loads logged.",
+    "text": "No pickups, returns or QC checks were recorded in the site records for Sunday 20 December."
    },
    "loads": [],
    "qcTotal": 0,
