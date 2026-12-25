@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-25T00:48:15+05:30",
+ "updated": "2026-12-26T00:44:31+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -4402,7 +4402,7 @@
      "crate": "r1222_2138",
      "out": "60006",
      "dco": "dco1222_2138",
-     "note": "Counts are taken from the outbound challan (time written 9:25). No return challan with matching counts was posted (re-checked on 25 December)."
+     "note": "Counts are taken from the outbound challan (time written 9:25). No return challan with matching counts was posted (re-checked on 26 December)."
     }
    ],
    "qcTotal": 2,
@@ -4463,7 +4463,7 @@
    "notes": [
     "Floor QC: reported done on an Ananta floor at 3:22 pm (2 videos and 3 photos); the floor was not stated.",
     "Outbound challans were posted for all 5 loads (DC 60002 to 60006).",
-    "Return challans were posted for 4 of 5 loads (DC 10499, 10500, 10994 and 10996); L-05 has no return challan on record (re-checked on 25 December).",
+    "Return challans were posted for 4 of 5 loads (DC 10499, 10500, 10994 and 10996); L-05 has no return challan on record (re-checked on 26 December).",
     "L-02's outbound challan has no crate count; its return challan shows 18 crates.",
     "L-04's outbound challan photo is blurred; its plate and bowl counts are taken from the return challan.",
     "No QC videos from Opal were posted for this day.",
@@ -4773,6 +4773,20 @@
     "DC 60113, time written 10:30 pm: 270 plates, 1,080 bowls, 7 crates (posted 10:29 pm).",
     "No QC videos from Opal or the Ananta floors were posted for this day."
    ],
+   "escalations": []
+  },
+  {
+   "date": "2026-12-25",
+   "closed": null,
+   "status": {
+    "kind": "info",
+    "title": "No loads logged.",
+    "text": "No pickups, returns or QC checks were recorded in the site records for Friday 25 December."
+   },
+   "loads": [],
+   "qcTotal": 0,
+   "qc": [],
+   "process": [],
    "escalations": []
   }
  ]
