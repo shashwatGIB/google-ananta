@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2026-12-27T00:44:26+05:30",
+ "updated": "2026-12-28T00:45:58+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -4801,6 +4801,75 @@
    "qcTotal": 0,
    "qc": [],
    "process": [],
+   "escalations": []
+  },
+  {
+   "date": "2026-12-27",
+   "closed": null,
+   "status": {
+    "kind": "info",
+    "title": "No loads collected. Ananta 6th and 3rd floors QC-checked for Monday breakfast (9:06 pm).",
+    "text": "No pickups, outbound or return challans were posted for Sunday 27 December. At 9:06 pm the InfinityBox team reported QC done on both Ananta floors for breakfast and posted photos of the checked plates and bowls; no QC videos were posted."
+   },
+   "loads": [],
+   "qcTotal": 0,
+   "qc": [],
+   "process": [
+    {
+     "k": "p1227_2106",
+     "t": "21:06",
+     "c": "Checked bowls in crates, ready for breakfast",
+     "s": "Ananta floor"
+    },
+    {
+     "k": "p1227_2106b",
+     "t": "21:06",
+     "c": "Checked bowls in crates on the rack",
+     "s": "Ananta floor"
+    },
+    {
+     "k": "p1227_2108",
+     "t": "21:08",
+     "c": "Checked bowls set out at the service counter",
+     "s": "Ananta floor"
+    },
+    {
+     "k": "p1227_2108b",
+     "t": "21:08",
+     "c": "Checked plates and bowls stocked on counter shelves",
+     "s": "Ananta floor"
+    },
+    {
+     "k": "p1227_2108c",
+     "t": "21:08",
+     "c": "Checked bowls in crates at the counter",
+     "s": "Ananta floor"
+    },
+    {
+     "k": "p1227_2108d",
+     "t": "21:08",
+     "c": "Checked plates and bowls on counter shelves",
+     "s": "Ananta floor"
+    },
+    {
+     "k": "p1227_2108e",
+     "t": "21:08",
+     "c": "Checked bowls in crates at the counter",
+     "s": "Ananta floor"
+    },
+    {
+     "k": "p1227_2108f",
+     "t": "21:08",
+     "c": "Checked plates stacked at the counter",
+     "s": "Ananta floor"
+    }
+   ],
+   "notes": [
+    "Floor QC: the 6th and 3rd floors reported QC done for Monday breakfast at 9:06 pm; 26 photos were posted between 9:06 and 9:08 pm.",
+    "At 9:07 pm the remaining plates and bowls were reported arranged at the counters on both floors.",
+    "No pickups, outbound challans or return challans were posted for this day.",
+    "No QC videos from Opal or the Ananta floors were posted for this day."
+   ],
    "escalations": []
   }
  ]
