@@ -1,6 +1,6 @@
 {
  "site": "Google Ananta, Bengaluru",
- "updated": "2027-01-01T00:47:13+05:30",
+ "updated": "2027-01-02T00:44:36+05:30",
  "days": [
   {
    "date": "2026-11-26",
@@ -5412,7 +5412,7 @@
    "status": {
     "kind": "warn",
     "title": "4 soiled loads collected from Ananta, 11:24 am to 3:39 pm; 1 returned from Opal on a challan with matching counts at 12:24 pm.",
-    "text": "Return challans for L-02, L-03 and L-04 had not been posted at the time of this update. Floor QC was reported on the Ananta 3rd and 6th floors at 12:04 pm with 1 video; no QC videos from Opal were posted."
+    "text": "Return challans for L-02, L-03 and L-04 were not posted. Floor QC was reported on the Ananta 3rd and 6th floors at 12:04 pm with 1 video; no QC videos from Opal were posted."
    },
    "loads": [
     {
@@ -5440,7 +5440,7 @@
      "crate": "r1231_1326",
      "out": "60039",
      "dco": "dco1231_1326",
-     "note": "Counts are taken from the outbound challan (time written 1:25 pm); the first digit of the plate figure is written across the ruled line and reads as 300. Return challan not posted at the time of this update."
+     "note": "Counts are taken from the outbound challan (time written 1:25 pm); the first digit of the plate figure is written across the ruled line and reads as 300. Return challan not posted."
     },
     {
      "id": "L-03",
@@ -5452,7 +5452,7 @@
      "crate": "r1231_1420",
      "out": "60040",
      "dco": "dco1231_1420",
-     "note": "Counts are taken from the outbound challan (time written 2:18 pm). Return challan not posted at the time of this update."
+     "note": "Counts are taken from the outbound challan (time written 2:18 pm). Return challan not posted."
     },
     {
      "id": "L-04",
@@ -5464,7 +5464,7 @@
      "crate": "r1231_1539",
      "out": "60041",
      "dco": "dco1231_1539",
-     "note": "Counts are taken from the outbound challan (time written 3:36 pm). Return challan not posted at the time of this update."
+     "note": "Counts are taken from the outbound challan (time written 3:36 pm). Return challan not posted."
     }
    ],
    "qcTotal": 1,
@@ -5519,10 +5519,24 @@
     "Floor QC: the 3rd and 6th floors reported QC done for lunch at 12:04 pm (1 video and 6 photos in total).",
     "Outbound challans were posted for all 4 loads (DC 60038 to 60041), each with a photo of the loaded crates.",
     "A return challan with matching plate, bowl and crate counts was posted for L-01 (DC 10972).",
-    "Return challans for L-02 (DC 60039), L-03 (DC 60040) and L-04 (DC 60041) had not been posted at the time of this update.",
+    "Return challans for L-02 (DC 60039), L-03 (DC 60040) and L-04 (DC 60041) were not posted.",
     "No QC videos from Opal were posted for this day.",
     "Pickup counts are taken from the outbound challans; the meal was not stated for any load."
    ],
+   "escalations": []
+  },
+  {
+   "date": "2027-01-01",
+   "closed": null,
+   "status": {
+    "kind": "info",
+    "title": "No loads logged.",
+    "text": "No pickups, returns or QC checks were recorded in the site records for Friday 1 January."
+   },
+   "loads": [],
+   "qcTotal": 0,
+   "qc": [],
+   "process": [],
    "escalations": []
   }
  ]
